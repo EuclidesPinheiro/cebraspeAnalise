@@ -1,4 +1,7 @@
 item fora de faixa: Q3257318 (37 chars)
+item fora de faixa: Q2491661 (30 chars)
+item fora de faixa: Q2352299 (38 chars)
+item fora de faixa: Q2359993 (35 chars)
 ids não crescentes em 2025/4.pdf
 ids não crescentes em 2025/8.pdf
 ids não crescentes em 2025/12.pdf
@@ -9,6 +12,15 @@ ids não crescentes em 2025/65.pdf
 ids não crescentes em 2026/9.pdf
 ids não crescentes em 2026/18.pdf
 ids não crescentes em 2026/25.pdf
+ids não crescentes em qconcursos-2024/pagina-006
+ids não crescentes em qconcursos-2024/pagina-009
+ids não crescentes em qconcursos-2024/pagina-017
+ids não crescentes em qconcursos-2024/pagina-036
+ids não crescentes em qconcursos-2024/pagina-039
+ids não crescentes em qconcursos-2024/pagina-044
+ids não crescentes em qconcursos-2024/pagina-065
+ids não crescentes em qconcursos-2024/pagina-077
+ids não crescentes em qconcursos-2024/pagina-083
 remissão sem asset: Q3307155
 remissão sem asset: Q3257344
 remissão sem asset: Q3257799
@@ -28,3 +40,8 @@ remissão sem asset: Q3166297
 remissão sem asset: Q3166299
 remissão sem asset: Q3167220
 remissão sem asset: Q3167222
+remissão sem asset: Q3103902
+remissão sem asset: Q3104100
+remissão sem asset: Q2488054
+remissão sem asset: Q2491537
+remissão sem asset: Q2378412

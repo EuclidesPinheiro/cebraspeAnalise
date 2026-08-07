@@ -1,0 +1,292 @@
+PARES CERTO/ERRADO QUASE IDENTICOS
+gerado de dataset\questoes.jsonl | limiar 0.6 | diff <= 40 palavras
+
+As diferencas entre as duas versoes estao entre [[colchetes]].
+
+==============================================================================
+1. Programação | sim=0.789 | 5 palavra(s) | MPE-GO | 2024
+
+  CERTO  (Q2467021):
+    Considerando - se que o código precedente foi desenvolvido em [[JavaScript]], é correto afirmar que o resultado, após sua execução, será [[* * * MPGO]]
+
+  ERRADO (Q2467020):
+    Considerando - se que o código precedente foi desenvolvido em [[Java]], é correto afirmar que o resultado, após sua execução, será [[0 1 2 3]]
+
+==============================================================================
+2. Governança de TI | sim=0.723 | 6 palavra(s) | MPO | 2024
+
+  CERTO  (Q2491423):
+    [[Planejar o levantamento das necessidades]] é uma atividade que compõe o subprocesso de [[diagnóstico]] previsto no Guia de Elaboração de PDTI do SISP.
+
+  ERRADO (Q2491424):
+    [[Definir metas e ações]] é uma atividade que compõe o subprocesso de [[preparação]] previsto no Guia de Elaboração de PDTI do SISP.
+
+==============================================================================
+3. Banco de Dados | sim=0.706 | 10 palavra(s) | FUNPRESP-EXE, Telebras | 2025/2026
+
+  CERTO  (Q3886853):
+    Em um banco de dados [[relacional]], os comandos SELECT e [[UPDATE fazem parte da]] DML ( data manipulation language).
+
+  ERRADO (Q3208400):
+    Em um banco de dados, os comandos [[de]] SELECT [[, UPDATE, INSERT]] e [[DELETE estão agrupados como]] DML ( data manipulation language).
+
+==============================================================================
+4. Programação | sim=0.787 | 11 palavra(s) | TSE | 2024
+
+  CERTO  (Q3110962):
+    Considere o seguinte código, escrito em [[Java]]. [[Esse]] código [[, ao ser executado,]] apresentará o resultado a seguir.
+
+  ERRADO (Q3110961):
+    Considere o seguinte código, escrito em [[HTML]]. [[O]] código [[precedente]] apresentará o resultado a seguir [[, ao ser executado]].
+
+==============================================================================
+5. Engenharia de Software | sim=0.779 | 11 palavra(s) | BDMG, InoversaSul | 2025
+
+  CERTO  (Q3145808):
+    No Scrum, product owner é [[o]] responsável por maximizar o valor do produto resultante do trabalho do [[time]] scrum.
+
+  ERRADO (Q3257362):
+    No Scrum, [[o]] product owner é responsável por maximizar o valor do produto resultante do trabalho do scrum [[team, além de criar o sprint backlog]].
+
+==============================================================================
+6. Direito Digital | sim=0.697 | 11 palavra(s) | ANATEL, FUNPRESP-EXE | 2024/2025
+
+  CERTO  (Q3208095):
+    [[De acordo com expressa previsão legal, o]] provedor de conexão à Internet [[não será]] civilmente [[responsabilizado]] por danos decorrentes de conteúdo gerado por terceiros.
+
+  ERRADO (Q3021689):
+    [[O]] provedor de conexão à Internet [[responderá]] civilmente por danos decorrentes de conteúdo gerado por terceiros.
+
+==============================================================================
+7. Banco de Dados | sim=0.801 | 13 palavra(s) | BDMG, TCE-RN | 2025/2026
+
+  CERTO  (Q3257336):
+    [[O]] esquema estrela [[constitui - se de]] uma tabela de fatos, várias tabelas de dimensão e chaves estrangeiras da tabela de fatos [[para as]] tabelas de dimensão.
+
+  ERRADO (Q4014203):
+    [[É chamado de]] esquema estrela [[o conjunto formado por]] uma tabela de fatos, várias tabelas de dimensão e chaves estrangeiras [[que relacionam dados]] da tabela de fatos [[aos dados das]] tabelas de dimensão.
+
+==============================================================================
+8. Direito Digital | sim=0.833 | 14 palavra(s) | Câmara dos Deputados, TRF - 6ª REGIÃO | 2025/2026
+
+  CERTO  (Q3169043):
+    A Lei Geral de Proteção de Dados [[Pessoais ( LGPD) não]] se [[aplica]] ao tratamento de dados pessoais realizado para fins exclusivos de atividades de [[investigação e]] repressão [[de]] infrações penais.
+
+  ERRADO (Q3932534):
+    A Lei Geral de Proteção de Dados [[aplica -]] se ao tratamento de dados pessoais realizado para fins [[exclusivamente jornalísticos e para fins]] exclusivos de atividades de repressão [[a]] infrações penais.
+
+==============================================================================
+9. Direito Digital | sim=0.675 | 14 palavra(s) | CGE-RJ, CTI | 2024
+
+  CERTO  (Q2375509):
+    [[A]] LGPD [[não se aplica ao]] tratamento de dados pessoais realizado [[para fins exclusivos]] de atividades de investigação e repressão de infrações penais.
+
+  ERRADO (Q2365615):
+    [[Submete - se à]] LGPD [[o]] tratamento de dados pessoais realizado [[exclusivamente com a finalidade]] de [[promover]] atividades de investigação e [[de]] repressão de infrações penais.
+
+==============================================================================
+10. Redes de Computadores | sim=0.654 | 14 palavra(s) | Polícia Federal | 2025
+
+  CERTO  (Q3531979):
+    A [[zone]] signing key é usada para assinar [[os registros DNS de uma zona de domínio]].
+
+  ERRADO (Q3531978):
+    A [[key]] signing key é usada para assinar [[as chaves zone signing keys e não deve ser compartilhada com nenhuma entidade]].
+
+==============================================================================
+11. Direito Digital | sim=0.76 | 17 palavra(s) | CGE-RJ, Câmara dos Deputados | 2024/2026
+
+  CERTO  (Q2375509):
+    A [[LGPD não]] se [[aplica]] ao tratamento de dados pessoais realizado para fins exclusivos de atividades de [[investigação e]] repressão [[de]] infrações penais.
+
+  ERRADO (Q3932534):
+    A [[Lei Geral de Proteção de Dados aplica -]] se ao tratamento de dados pessoais realizado para fins [[exclusivamente jornalísticos e para fins]] exclusivos de atividades de repressão [[a]] infrações penais.
+
+==============================================================================
+12. Direito Digital | sim=0.602 | 17 palavra(s) | Prefeitura de Cachoeiro de Itapemirim - ES, TRF - 6ª REGIÃO | 2024/2025
+
+  CERTO  (Q2464555):
+    [[Dado]] pessoal [[sobre]] origem racial ou étnica, [[para]] a [[LGPD]], é [[considerado]] como dado pessoal [[sensível]].
+
+  ERRADO (Q3170259):
+    [[Conforme a LGPD, o dado]] pessoal [[relativo a]] origem racial ou étnica, [[bem como]] a [[convicção religiosa e opinião política]], é [[classificado]] como dado pessoal [[anonimizado]].
+
+==============================================================================
+13. Banco de Dados | sim=0.675 | 18 palavra(s) | CAPES, STJ | 2024
+
+  CERTO  (Q3103940):
+    [[Quando]] uma tabela está na [[terceira]] forma normal [[( 3FN),]] toda coluna [[que]] não [[é]] chave depende diretamente da chave primária [[, sem dependências indiretas]].
+
+  ERRADO (Q2415854):
+    [[Em um banco de dados relacional,]] uma tabela está na [[segunda]] forma normal [[quando]] toda coluna não chave depende diretamente da chave primária.
+
+==============================================================================
+14. Programação | sim=0.752 | 19 palavra(s) | TSE | 2024
+
+  CERTO  (Q3110960):
+    [[O]] código [[a seguir]], escrito em HTML [[e JavaScript]], ao ser executado [[, apresentará 2 como resultado]].
+
+  ERRADO (Q3110961):
+    [[Considere o seguinte]] código, escrito em HTML [[. O código precedente apresentará o resultado a seguir]], ao ser executado.
+
+==============================================================================
+15. Direito Digital | sim=0.672 | 19 palavra(s) | AgSUS, EMBRAPA | 2025/2026
+
+  CERTO  (Q4055287):
+    A realização de estudos por órgão de pesquisa, [[garantida, sempre que possível]], a anonimização dos dados pessoais [[, constitui hipótese em que é permitido o tratamento de dados pessoais]].
+
+  ERRADO (Q3280610):
+    A realização de estudos por órgão de pesquisa [[deve assegurar]], [[em qualquer hipótese]], a anonimização dos dados pessoais.
+
+==============================================================================
+16. Direito Digital | sim=0.615 | 19 palavra(s) | Câmara dos Deputados, ICMBIO | 2025/2026
+
+  CERTO  (Q3282642):
+    [[Não se aplica a]] Lei Geral de Proteção de Dados [[Pessoais ( LGPD)]] ao tratamento de dados pessoais para fins exclusivamente jornalísticos e [[artísticos]].
+
+  ERRADO (Q3932534):
+    [[A]] Lei Geral de Proteção de Dados [[aplica - se]] ao tratamento de dados pessoais [[realizado]] para fins exclusivamente jornalísticos e [[para fins exclusivos de atividades de repressão a infrações penais]].
+
+==============================================================================
+17. Direito Digital | sim=0.629 | 20 palavra(s) | CTI, TRF - 6ª REGIÃO | 2024/2025
+
+  CERTO  (Q3169043):
+    [[A Lei Geral de Proteção de Dados Pessoais (]] LGPD [[) não se aplica ao]] tratamento de dados pessoais realizado [[para fins exclusivos]] de atividades de investigação e repressão de infrações penais.
+
+  ERRADO (Q2365615):
+    [[Submete - se à]] LGPD [[o]] tratamento de dados pessoais realizado [[exclusivamente com a finalidade]] de [[promover]] atividades de investigação e [[de]] repressão de infrações penais.
+
+==============================================================================
+18. Segurança da Informação | sim=0.671 | 21 palavra(s) | CNPQ, INPI | 2024
+
+  CERTO  (Q2378423):
+    O becape [[diferencial copia somente os dados modificados desde o último becape completo, enquanto o]] incremental [[copia somente os]] arquivos modificados desde o último becape [[, independentemente do tipo]].
+
+  ERRADO (Q2355951):
+    O becape incremental [[faz cópias dos]] arquivos modificados desde o último becape [[full]].
+
+==============================================================================
+19. Governança de TI | sim=0.666 | 22 palavra(s) | MPO, TRF - 6ª REGIÃO | 2024/2025
+
+  CERTO  (Q2491448):
+    [[O sistema]] de valor de serviço [[( SVS)]] é [[formado]] pelos [[seguintes componentes: cadeia de valor de serviços,]] princípios orientadores, [[práticas]] e [[governança,]] melhoria contínua.
+
+  ERRADO (Q3167165):
+    [[A cadeia]] de valor de serviço [[do ITIL v4]] é [[formada pelas práticas,]] pelos princípios orientadores, [[pela governança]] e [[pela]] melhoria contínua.
+
+==============================================================================
+20. Programação | sim=0.616 | 22 palavra(s) | FUB, MPE-GO | 2024/2025
+
+  CERTO  (Q2467021):
+    Considerando [[- se que]] o código precedente [[foi desenvolvido em JavaScript]], é correto afirmar que o resultado [[, após sua execução, será * * * MPGO]]
+
+  ERRADO (Q3468204):
+    Considerando o código [[em Python]] precedente, é correto afirmar que [[sua execução apresentará]] o resultado [[a seguir.]]
+
+==============================================================================
+21. Governança de TI | sim=0.759 | 23 palavra(s) | CNPQ, MPE-CE | 2024/2025
+
+  CERTO  (Q2354985):
+    As quatro dimensões [[de gerenciamento]] de serviço [[definidas pela]] ITIL 4 [[são:]] organizações e pessoas; [[informação]] e tecnologia; parceiros e fornecedores; e fluxos de valor e processos.
+
+  ERRADO (Q3307183):
+    As quatro dimensões [[da gestão]] de serviço [[do]] ITIL 4 [[—]] organizações e pessoas; [[informações]] e tecnologia; parceiros e fornecedores; e fluxos de valor e processos [[— são independentes entre si e não afetam a eficácia do sistema de valor de serviço]].
+
+==============================================================================
+22. Governança de TI | sim=0.806 | 24 palavra(s) | CNPQ, TRF - 6ª REGIÃO | 2024/2025
+
+  CERTO  (Q2354986):
+    [[Cadeia]] de valor de serviço [[,]] práticas, princípios orientadores, governança e melhoria contínua [[são os principais componentes do sistema de valores de serviço da ITIL 4]].
+
+  ERRADO (Q3167165):
+    [[A cadeia]] de valor de serviço [[do ITIL v4 é formada pelas]] práticas, [[pelos]] princípios orientadores, [[pela]] governança e [[pela]] melhoria contínua.
+
+==============================================================================
+23. Redes de Computadores | sim=0.663 | 27 palavra(s) | TRF - 6ª REGIÃO | 2025
+
+  CERTO  (Q3168958):
+    [[Enquanto o]] modelo OSI é composto por sete camadas, [[o modelo]] TCP [[/]] IP [[possui apenas quatro]] camadas [[: a]] de [[aplicação, a]] de transporte [[, a de Internet e a de acesso à rede]].
+
+  ERRADO (Q3168957):
+    [[O]] modelo OSI é composto por sete camadas, [[e os protocolos]] TCP [[e]] IP [[fazem parte, respectivamente, das]] camadas de [[rede e]] de transporte.
+
+==============================================================================
+24. Governança de TI | sim=0.633 | 27 palavra(s) | CNPQ, PC-DF | 2024/2025
+
+  CERTO  (Q2352273):
+    [[No]] domínio [[de]] avaliar, dirigir e monitorar [[, encontram - se processos de governança do Cobit 2019]].
+
+  ERRADO (Q3156755):
+    [[A definição de um sistema de gestão da segurança da informação é um dos processos do]] domínio avaliar, dirigir e monitorar.
+
+==============================================================================
+25. Banco de Dados | sim=0.698 | 30 palavra(s) | FUNPRESP-JUD, Telebras | 2026
+
+  CERTO  (Q3886853):
+    [[Em um banco de dados relacional, os comandos SELECT e UPDATE]] fazem parte [[da]] DML ( data manipulation language).
+
+  ERRADO (Q4199181):
+    [[As operações CRUD]] fazem parte [[do]] DML ( data manipulation language) [[e referem - se aos comandos de DELETE, INSERT, SELECT e UPDATE aplicados em tabelas]].
+
+==============================================================================
+26. Governança de TI | sim=0.667 | 31 palavra(s) | CAPES, CAU-BR | 2024
+
+  CERTO  (Q2359289):
+    DSS ( entregar, servir e suportar) [[representa um dos domínios do COBIT]].
+
+  ERRADO (Q2415800):
+    [[Os objetivos de governança e gerenciamento no COBIT estão agrupados em cinco domínios, nos quais não há processos relativos diretamente à segurança no domínio]] DSS ( entregar, servir e suportar).
+
+==============================================================================
+27. Governança de TI | sim=0.916 | 32 palavra(s) | CAU-BR, CNPQ | 2024
+
+  CERTO  (Q2359284):
+    [[O elemento central do sistema de valor de serviços ( SVS) do ITIL é a]] cadeia de valor de serviço.
+
+  ERRADO (Q2352274):
+    [[A]] cadeia de valor de serviço [[do ITIL v4 possui como elemento central o sistema de valor de serviço ( SVS)]].
+
+==============================================================================
+28. Programação | sim=0.803 | 32 palavra(s) | TSE | 2024
+
+  CERTO  (Q3110959):
+    Considere o código a seguir, [[escrito em Java. No código precedente há um exemplo de polimorfismo;]] ao ser executado [[, o código apresentará o seguinte resultado]].
+
+  ERRADO (Q3110961):
+    Considere o [[seguinte]] código [[, escrito em HTML. O código precedente apresentará o resultado]] a seguir, ao ser executado.
+
+==============================================================================
+29. Banco de Dados | sim=0.652 | 32 palavra(s) | EMBRAPA, TRT - 10ª REGIÃO (DF e TO) | 2025
+
+  CERTO  (Q3258098):
+    [[Para que uma relação esteja na]] terceira forma normal ( 3FN) [[, ela deve estar na]] segunda forma normal ( 2FN) e [[todos os seus]] atributos não chave [[devem depender diretamente da chave primária, sem dependências transitivas]].
+
+  ERRADO (Q3287335):
+    [[Em um banco de dados relacional, a]] terceira forma normal ( 3FN) [[é alcançada se o banco de dados estiver em]] segunda forma normal ( 2FN) e [[não houver dependências transitivas dos]] atributos não chave [[entre si]].
+
+==============================================================================
+30. Banco de Dados | sim=0.676 | 36 palavra(s) | FUNPRESP-EXE, FUNPRESP-JUD | 2025/2026
+
+  CERTO  (Q4199180):
+    [[As operações CRUD fazem parte do]] DML ( data manipulation language) [[e referem - se aos comandos de DELETE, INSERT, SELECT e UPDATE aplicados em tabelas]].
+
+  ERRADO (Q3208400):
+    [[Em um banco de dados, os comandos de SELECT, UPDATE, INSERT e DELETE estão agrupados como]] DML ( data manipulation language).
+
+==============================================================================
+31. Direito Digital | sim=0.664 | 39 palavra(s) | MPE-TO, TRT - 10ª REGIÃO (DF e TO) | 2024/2025
+
+  CERTO  (Q2417084):
+    A [[lei não]] se aplica [[ao tratamento de]] dados pessoais provenientes de fora do território nacional que não sejam objeto de [[uso compartilhado de dados]] com agentes de tratamento brasileiros [[, desde que o país de proveniência proporcione grau de proteção de dados pessoais adequado ao previsto na lei]].
+
+  ERRADO (Q3257010):
+    A [[Lei Geral de Proteção de Dados Pessoais ( LGPD) também]] se aplica [[a]] dados pessoais provenientes de fora do território nacional [[, mesmo]] que não sejam objeto de [[compartilhamento]] com agentes de tratamento brasileiros.
+
+==============================================================================
+32. Programação | sim=0.699 | 40 palavra(s) | MPE-CE, TSE | 2024/2025
+
+  CERTO  (Q3307152):
+    Considere o código em [[Python]] a seguir [[. Esse código]], ao ser executado [[, apresentará o seguinte resultado]]. [[{ 14: 2, 57: 3, 8: 1, 25: 2, 89: 1 }]]
+
+  ERRADO (Q3110961):
+    Considere o [[seguinte]] código [[, escrito]] em [[HTML. O código precedente apresentará o resultado]] a seguir, ao ser executado.

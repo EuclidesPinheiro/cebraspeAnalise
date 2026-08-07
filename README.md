@@ -1,110 +1,119 @@
-# Extrator de questões CESPE/CEBRASPE (Qconcursos → JSONL)
+# Dataset e análise de questões CESPE/CEBRASPE de TI
 
-Pipeline determinístico que converte PDFs de questões do Qconcursos em um dataset JSONL.
-**2.383 questões** extraídas de **120 PDFs** (84 de 2025, 36 de 2026), sem nenhum arquivo com falha.
+Pipeline determinístico que converte questões de concurso em um dataset JSONL, mais as
+análises estatísticas feitas sobre ele.
 
-## Resultado
+**4.545 questões** de TI aplicadas pelo CESPE/CEBRASPE entre 2024 e 2026, de 54 órgãos,
+com gabarito. Validação sem falhas.
 
 | | |
 |---|---|
-| Questões | 2.383 (1.678 de 2025, 705 de 2026) |
+| Questões | 4.545 (2024: 2.162 · 2025: 1.678 · 2026: 705) |
 | Ids duplicados | 0 |
-| Gabaritos | 1.197 C / 1.186 E → 50,2 % C |
-| Assets (imagens) | 98, em 79 questões |
-| Órgãos / disciplinas / assuntos | 31 / 10 / 281 |
+| Gabaritos | 2.309 C / 2.236 E → 50,8 % C |
+| Órgãos / disciplinas / assuntos | 54 / 10 / 317 |
+
+## Três caminhos de ingestão
+
+O dataset foi montado por três rotas, porque a fonte mudou ao longo do projeto.
+
+**1. PDF do Qconcursos** (`extrator.py`) — 2.383 questões de 2025-26. A rota difícil: os
+PDFs vêm de impressão via Firefox/cairo, que embaralha a ordem de leitura, vetoriza os
+glifos do gabarito e quebra as ligaduras. Exige `ligaduras.py` (identidade de glifo por
+hash do contorno) e `gabarito.py` (OCR sobre alfabeto de dois símbolos).
+
+**2. HTML do Qconcursos** (`converter_html.py`) — 2.097 questões de 2024. A rota fácil,
+descoberta depois: o botão "Imprimir" aponta para a mesma URL com `&print=true`, que
+devolve HTML comum com os dados já estruturados e o gabarito no rodapé. **Nenhum dos
+problemas acima existe nessa rota.** Ver a skill `qconcursos-extracao`.
+
+**3. OCR de prova original** (`converter_bacen.py`) — 65 questões do BACEN 2024. A prova
+saiu do ar no Qconcursos; o PDF da Cebraspe tem camada de texto inútil (fontes
+Type0/Identity-H sem ToUnicode, glifos anônimos na Área de Uso Privado). Transcrito por
+OCR e revisado, com os 5 itens anulados removidos.
 
 ## Módulos
 
 | arquivo | papel |
 |---|---|
-| `extrator.py` | parsing por blocos, pareamento geométrico, montagem do JSONL |
-| `ligaduras.py` | identificação das ligaduras corrompidas pelo contorno do glifo |
-| `gabarito.py` | extração dos gabaritos (único ponto de OCR do projeto) |
-| `validar.py` | checagens de integridade sobre o JSONL |
+| `extrator.py` | rota PDF: parsing por blocos, pareamento geométrico |
+| `ligaduras.py` | resolve ligaduras corrompidas pelo hash do contorno do glifo |
+| `gabarito.py` | OCR dos gabaritos vetorizados (único OCR da rota PDF) |
+| `converter_html.py` | rota HTML → schema |
+| `converter_bacen.py` | prova do BACEN (OCR) → schema, com remoção de anuladas |
+| `mesclar.py` | mescla lotes no dataset canônico, com backup e checagem de id |
+| `validar.py` | checagens de integridade |
 | `relatorio.py` | agregados por ano, órgão, disciplina e assunto |
 
-Nenhum LLM participa da extração. O OCR fica confinado a `gabarito.py`, sobre um alfabeto de
-dois símbolos (`C`/`E`).
+## Análises
+
+| arquivo | pergunta que responde |
+|---|---|
+| `analise.py` | cobertura do edital, questões recicladas, deriva temporal |
+| `analise_gabarito.py` | o gabarito é previsível pelo texto? |
+| `analise_sequencia.py` | há estrutura escondida na sequência de gabaritos? |
+| `analise_combinada.py` | os sinais somam? |
+| `analise_estrutural.py` | comprimento e pontuação influenciam? |
+| `analise_pares.py` | pares C/E quase idênticos — o que a banca troca? |
+
+Todas usam **split temporal** (treina em 2024-25, testa em 2026), não aleatório: questões
+recicladas cairiam dos dois lados de um split aleatório e inflariam o resultado.
+
+### Principais achados
+
+**O CESPE equilibra C e E dentro de cada bloco de comando.** Em 175 blocos de 4 itens,
+nenhum teve os quatro ERRADO (o acaso previa 10) e 61 % saíram exatamente 2-2 (esperado
+37 %). Sabendo n−1 itens de um bloco, o último se acerta em 72,7 %. É o sinal mais forte
+do projeto — e independe de entender a questão.
+
+**Marcadores linguísticos existem, mas são fracos.** `não pode / impossível` → 79 % ERRADO;
+`apenas / somente` → 65 % ERRADO; `pode / geralmente` → 66 % CERTO. Já
+`sempre / nunca / todo` **não sobrevive** ao teste (+2,1 p.p., p = 0,37) — é folclore.
+Modelo só com texto: 53,8 % fora da amostra, fraco demais isolado.
+
+**Item curto é suspeito.** Até ~18 palavras, 60 % ERRADO. Dentro do mesmo bloco — mesmo
+assunto, mesma prova — o item mais longo é o CERTO em 56 % das vezes.
+
+**A banca não falsifica trocando uma palavra.** Zero pares quase idênticos com gabarito
+oposto e diff pequeno. Quando produz variantes, **recombina taxonomias**: troca um membro
+da lista ou muda a extensão dela.
 
 ## Uso
 
 ```bash
-pip install pymupdf pytesseract pillow      # + binário do Tesseract
-python extrator.py --todos                  # gera dataset/questoes.jsonl
+pip install pymupdf pytesseract pillow numpy      # + binário do Tesseract
+python extrator.py --todos                        # rota PDF
+python converter_html.py bruto.json               # rota HTML
+python converter_bacen.py                         # prova do BACEN
+python mesclar.py --add dataset/questoes-2024.jsonl dataset/questoes-bacen-2024.jsonl
 python validar.py dataset/questoes.jsonl
-python relatorio.py dataset/questoes.jsonl
+python analise.py
 ```
-
-O OCR dos gabaritos é cacheado em `dataset/gabaritos.json`; com o cache o reprocessamento
-completo leva ~2 min, contra ~35 min do run frio (`--sem-cache`).
 
 ## Schema
 
 ```json
 {
-  "id": "Q3684225",
-  "ano": 2025,
-  "banca": "CESPE / CEBRASPE",
-  "orgao": "TCE-RS",
-  "prova": "CESPE / CEBRASPE - 2025 - TCE-RS - Auditor de Controle Externo (ACE) - Especialidade: Tecnologia da Informação",
-  "cargo": "Auditor de Controle Externo (ACE)",
-  "especialidade": "Tecnologia da Informação",
-  "disciplina": "Engenharia de Software",
-  "assuntos": ["Engenharia de Requisitos"],
-  "comando": "Em relação a BPMN 2.0, engenharia de requisitos e engenharia de usabilidade, julgue o próximo item.",
-  "item": "Em sistemas complexos, a especificação de requisitos demanda documentos formais...",
-  "tipo": "CE",
-  "gabarito": "C",
-  "assets": [],
-  "conteudo_incompleto": false,
+  "id": "Q3684225", "ano": 2025, "banca": "CESPE / CEBRASPE", "orgao": "TCE-RS",
+  "prova": "CESPE / CEBRASPE - 2025 - TCE-RS - ... - Especialidade: Tecnologia da Informação",
+  "cargo": "Auditor de Controle Externo (ACE)", "especialidade": "Tecnologia da Informação",
+  "disciplina": "Engenharia de Software", "assuntos": ["Engenharia de Requisitos"],
+  "comando": "Em relação a BPMN 2.0 ... julgue o próximo item.",
+  "item": "Em sistemas complexos, a especificação de requisitos demanda ...",
+  "tipo": "CE", "gabarito": "C", "assets": [], "conteudo_incompleto": false,
   "origem": {"arquivo": "2025/1.pdf", "pagina": 1, "indice_no_arquivo": 1}
 }
 ```
 
-## Como o PDF foi lido
-
-Os PDFs vêm de impressão via Firefox/cairo, o que cria quatro problemas não óbvios.
-
-**1. Ordem de leitura embaralhada.** O texto sai com todos os blocos de metadata jogados
-para o fim da página. O pareamento é geométrico: a linha 1 do nome da prova tem exatamente
-o mesmo `y0` do cabeçalho da questão correspondente. Os dois fluxos são separados pela
-primeira queda de `y0` na sequência de blocos, com checagem de conteúdo para abortar o
-arquivo caso o corte saia errado.
-
-**2. Ligaduras sem ToUnicode.** As ligaduras `fi`/`fl`/`ff`/`ffi` chegam como códigos de
-controle `0x01`–`0x04`. O mapa **não** é global nem por documento: o cairo emite vários
-subsets da mesma fonte no mesmo PDF (`f-0-0`, `f-1-0`, `f-2-1`, …), cada um com ordenação
-de glifos própria — no mesmo arquivo, `0x01` pode ser `fi` num subset e `fl` noutro.
-
-A identidade correta do glifo é o **hash SHA-1 do seu contorno** na tabela `glyf` do subset
-embutido: o mesmo contorno tem o mesmo hash em qualquer subset e em qualquer arquivo, então
-basta ancorar cada hash uma vez, globalmente. As fontes são renomeadas em memória para
-`F<xref>` para que os spans identifiquem o subset exato. No corpus, os **24 glifos** de
-ligadura foram 100 % resolvidos por votação sobre um léxico, sem nenhum conflito
-(10 `fi`, 8 `fl`, 3 `ff`, 3 `ffi`) — ver `dataset/ligaduras.json`. Um voto conflitante
-aborta o arquivo em vez de adivinhar.
-
-**3. Gabaritos vetorizados.** As letras `C`/`E` do rodapé viraram curvas; só os números
-(`1:`, `2:`) continuam como texto. `gabarito.py` ancora na bbox de cada número, recorta
-11 pt à direita a 600 dpi e classifica o glifo isolado com Tesseract restrito ao alfabeto
-`CE`. Seis dos 120 arquivos escapam do caso feliz (bloco de gabarito partido em duas
-páginas, poucos marcadores, glifo não classificado); `extrator.py` cobre esses casos
-reaproveitando as primitivas do próprio módulo, sem escrever OCR novo.
-
-**4. Código e tabelas como imagem raster.** Questões de Java, SQL e JavaScript dizem "o
-código a seguir" e o código não existe na camada de texto. Essas imagens são extraídas para
-`dataset/assets/` e a questão é marcada com `conteudo_incompleto: true`.
-
 ## Validação
 
-`validar.py` falha ruidosamente em: total, ids duplicados, campos obrigatórios, resíduos de
-codificação (`\x01`–`\x04`, `�`, `\xa0`) e distribuição de gabaritos fora de 40–60 % C.
-Esse último é o check mais importante: pareamento deslocado é um erro silencioso que
-contaminaria o dataset inteiro sem gerar exceção.
+`validar.py` **falha** em: ids duplicados, campos obrigatórios vazios, resíduo de
+codificação (`\x01`–`\x04`, `�`, `\xa0`) e distribuição de C fora de 40–60 %.
 
-Três checagens são apenas informativas e foram inspecionadas:
+Esse último é o que importa: pareamento deslocado é o único erro que corromperia tudo em
+silêncio, sem gerar exceção.
 
-- **1 item fora da faixa de tamanho** — `Q3257318`, item legítimo de 37 caracteres.
-- **10 arquivos com ids não crescentes** — todos mudam de órgão no meio do arquivo; dentro
-  de cada bloco de órgão os ids seguem crescentes em 100 % dos casos.
-- **19 remissões a "código a seguir" sem asset** — o código está na própria camada de texto.
+Uma lição do projeto: **a validação de schema não pega erro de conteúdo.** Uma conversão
+passou com 0 falhas tendo 40 % dos registros corrompidos — comando e item fundidos por um
+`<br>` não convertido. O que denunciou foi comparar a taxa de "sem comando" com um lote
+já conhecido (48 % contra 7 %). Compare sempre lotes novos contra a baseline.

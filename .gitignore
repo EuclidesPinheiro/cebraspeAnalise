@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .claude/settings.local.json
 amostras/
+
+# IDE
+.idea/
+
+# backups automáticos do mesclar.py
+dataset/*.bak.jsonl

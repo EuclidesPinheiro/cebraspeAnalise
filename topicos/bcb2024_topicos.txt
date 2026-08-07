@@ -1,0 +1,100 @@
+# Tópicos cobrados na prova CEBRASPE - BCB - Edital 2024 (conhecimentos específicos, itens 51-120)
+# Derivado da leitura direta da prova. Um tópico por linha.
+# Uso: python relatorio.py questoes.jsonl --edital bcb2024_topicos.txt
+# Objetivo: identificar (a) tópicos do BCB sem cobertura no seu corpus = ponto cego
+#           (b) tópicos do seu corpus ausentes no BCB = candidatos a descarte
+
+## CIENCIA DE DADOS (14 itens - 20%)
+Bag of words (BoW) e representação vetorial de texto
+Processamento de linguagem natural
+Validação cruzada e K-fold
+Overfitting e underfitting
+Deep learning e machine learning - fronteira entre os conceitos
+Descida de gradiente e retropropagação
+Hadoop - Secondary NameNode, namespace, HDFS
+Big Data - processamento distribuído
+Qualidade de dados - consistência
+Aprendizado supervisionado e não supervisionado
+Agrupamento (clustering)
+Transfer learning - indutivo vs transdutivo
+LLM - parâmetro temperature
+LLM - threads, assistants, instruções e ferramentas
+IA generativa
+Redes neurais - LSTM vs redes convolucionais
+MLOps - ciclo de produção de modelos
+MLOps - versionamento de modelos e reprodutibilidade
+Governança e ética de inteligência artificial
+Transparência algorítmica
+
+## SEGURANCA DA INFORMACAO (7 itens - 10%)
+SAML 2.0 - sujeito, identity provider, service provider
+SAML vs OAuth2 - distinção
+Single sign-on (SSO)
+Fuzzing
+XSS (cross-site scripting) e sanitização de entrada
+MFA - múltiplos fatores de autenticação
+MFA adaptativa
+NIST CSF 2.0 - funções do núcleo
+
+## ENGENHARIA DE SOFTWARE (24 itens - 34%)
+WebSocket - fluxo de mensagens vs fluxo de bytes
+Balanceamento de carga - modo espera ativa
+HTTP/2 vs HTTP/1 - conexões persistentes e multiplexação
+gRPC e protocolo de transporte
+DevOps - princípios
+DevSecOps - DAST e OWASP
+Integração e entrega contínuas (CI/CD)
+Desenvolvimento seguro - controles vs vetores de ataque
+Rate limiting e HTTP 429
+BDD - behavior driven development
+TDD - test driven development
+Kubernetes - orquestração, pods e nós
+Serverless - modelo de responsabilidade
+BaaS (backend as a service)
+FaaS (function as a service) - contêineres stateless
+Programação assíncrona vs execução sequencial
+Multithreading em Python
+UX design vs UI design
+REST e arquitetura RESTful - stateless
+GraphQL vs REST
+Padrões GoF - abstract factory, facade, builder
+Padrões GoF - composite, decorator, memento
+DLT (distributed ledger technology) e blockchain
+Rastreio de código Java - recursão
+Rastreio de código Python - len() sobre tipos distintos
+
+## INFRAESTRUTURA EM TI (17 itens - 24%)
+Infraestrutura como código (IaC)
+Docker
+Kubernetes - manifesto YAML, kind Service vs Deployment
+Kubernetes - kube-scheduler vs autoscaling
+Kubernetes - runtimes CRI-O e containerd
+Monitoramento e observabilidade
+Grafana - data sources e dashboards
+Prometheus - métricas gauge vs counter
+APM - traces e taxa de erro
+HTTP - camada de aplicação
+LDAP e Active Directory
+Virtualização - live migration e pré-cópia
+Nuvem IaaS vs PaaS - fronteira de responsabilidade
+Alta disponibilidade e downtime
+Failover vs failback
+SDN - software defined networking
+Windows Admin Center e clusters hiperconvergentes
+LAN e WAN
+Linux - dpkg e gerenciamento de dependências
+
+## BANCOS DE DADOS (4 itens - 6%)
+Sharding em bancos NoSQL
+SQL - subqueries
+Normalização - 3FN vs 4FN e dependências multivaloradas
+Data warehouse - concorrência e deadlocks
+
+## GESTAO EM TI (4 itens - 6%)
+Scrum - sprint planning e papel do product owner
+Scrum - definição de pronto
+Kanban
+Governança de dados - planejamento e estratégia
+ITIL v4 - gerenciamento de risco
+ITIL v4 - gerenciamento do nível de serviço
+
