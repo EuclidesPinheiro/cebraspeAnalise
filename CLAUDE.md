@@ -1,0 +1,104 @@
+# CLAUDE.md
+
+Dataset e análise de questões CESPE/CEBRASPE de TI. O objetivo do usuário é o concurso do
+**Banco Central, previsto para 2027**; o edital de referência é o de 2023/24 (`topicos/`).
+
+O `README.md` documenta o projeto para humanos. Este arquivo é o que **você** precisa saber
+para não repetir erros já cometidos aqui.
+
+## Regras que economizam horas
+
+**Para extrair questões novas do Qconcursos, use a skill `qconcursos-extracao`.**
+Não reimplemente. Não use a rota PDF.
+
+**A rota PDF (`extrator.py`, `ligaduras.py`, `gabarito.py`) é legado.** Ela existe porque os
+PDFs originais vinham de impressão Firefox/cairo — ordem de leitura embaralhada, gabarito
+vetorizado, ligaduras quebradas. A rota HTML (`&print=true`) não tem nenhum desses
+problemas. Mantenha o código, mas só rode se precisar reprocessar os PDFs de `2025/` e
+`2026/`.
+
+**`validar.py` passar NÃO significa que a conversão está certa.** Ele checa schema, não
+conteúdo. Uma conversão já passou com 0 falhas tendo 40% dos registros corrompidos. Depois
+de qualquer lote novo, compare contra a baseline conhecida:
+
+```
+sem comando ≈ 6–8%     (48% = comando e item fundidos)
+distribuição de C ≈ 50% (fora de 40–60% = pareamento deslocado)
+```
+
+**Nunca mescle direto no `dataset/questoes.jsonl`.** Use `mesclar.py`, que faz backup
+carimbado e aborta em id duplicado. Escreva lotes novos em arquivo próprio primeiro.
+
+**Registros sem gabarito ou sem órgão vão para arquivo de quarentena**, não para o dataset
+canônico — senão o arquivo inteiro reprova na validação. Ver
+`questoes-2024-sem-metadados.jsonl`.
+
+## Análises: convenções obrigatórias
+
+**Split temporal, nunca aleatório.** Treina em 2024-25, testa em 2026. Split aleatório
+infla o resultado porque questões recicladas caem dos dois lados — e o uso real é prever
+um ano futuro.
+
+**Corrija para comparações múltiplas.** Bonferroni sobre o nº de hipóteses testadas. Uma
+alegação já morreu assim: "sempre/nunca = errado" parecia forte (z=+3,68) e não sobreviveu
+(+2,1 p.p., p=0,37) quando testada direito.
+
+**Ambiente: numpy e pandas sim; sklearn e scipy NÃO.** Não tente instalar. Regressão
+logística, AUC, TF-IDF e similaridade de cosseno estão implementados à mão nos scripts —
+reuse de lá.
+
+## O que já foi respondido (não refaça)
+
+| pergunta | resposta |
+|---|---|
+| Gabarito é previsível pelo texto? | Fracamente. AUC 0,578 — é o teto do sinal, não da amostra |
+| Marcadores absolutos (sempre/nunca)? | **Não funciona.** Folclore |
+| Combinar sinal linguístico + bloco? | **Piora** (−1,8 p.p.). Use o bloco sozinho |
+| A banca falsifica trocando palavras? | **Não.** Zero pares quase idênticos com diff pequeno |
+| Pontuação, siglas, números? | Nulo, todos testados |
+| Dificuldade da questão? | Impossível — não há taxa de acerto no dataset |
+
+**O achado principal:** o CESPE equilibra C e E dentro de cada bloco de comando. Em 175
+blocos de 4 itens, nenhum teve os quatro ERRADO (esperado 10). Sabendo n−1 do bloco,
+acerta-se o último em 72,7%.
+
+**Limitação conhecida desse achado:** os blocos vêm **fragmentados** da exportação do
+Qconcursos — um "bloco de 2" costuma ser pedaço de um de 4. Mais dados não consertam isso;
+só provas originais consertariam.
+
+## Ponto cego atual
+
+O dataset cobre **70 das 120 questões** da prova. Os `discipline_ids` da URL filtram só TI.
+Ficaram de fora: Língua Portuguesa (25 questões — mais que qualquer bloco de TI), Macro e
+Microeconomia (10), Lógica e Estatística (10), Direito Administrativo (5).
+
+Se o usuário pedir para aumentar o dataset, essa é a busca de maior retorno — não anos
+anteriores de TI.
+
+## Comandos
+
+```bash
+python converter_html.py <bruto.json>          # rota HTML -> schema
+python converter_bacen.py                      # prova do BACEN (OCR) -> schema
+python mesclar.py --add <lote.jsonl> [...]     # mescla com backup
+python validar.py dataset/questoes.jsonl
+python relatorio.py dataset/questoes.jsonl
+python analise.py                              # cobertura, reciclagem, deriva
+python analise_gabarito.py                     # marcadores + modelo
+python analise_sequencia.py                    # balanceamento por bloco
+python analise_estrutural.py                   # comprimento e pontuação
+python analise_pares.py                        # pares C/E
+```
+
+## Estado do repositório
+
+Remoto: `https://github.com/EuclidesPinheiro/cebraspeAnalise.git` — sincronizado.
+
+O git deste ambiente carrega contornos da antiga VPN corporativa que **não são mais
+necessários**: `http.sslverify=false` (risco de segurança, o push funciona com verificação
+ligada), `http.version=HTTP/1.1` e um `postbuffer` de 500 MB. O usuário foi avisado; não
+mexa sem pedir.
+
+Os PDFs de origem (120 do Qconcursos + a prova da Cebraspe) estão versionados. Se o
+repositório for público isso redistribui conteúdo de terceiros — já sinalizado ao usuário,
+decisão dele.
