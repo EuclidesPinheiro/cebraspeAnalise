@@ -51,16 +51,47 @@ reuse de lá.
 
 | pergunta | resposta |
 |---|---|
-| Gabarito é previsível pelo texto? | Fracamente. AUC 0,578 — é o teto do sinal, não da amostra |
+| Gabarito é previsível pelo texto? | **Na média não** (AUC 0,578), **na cauda sim** — ver hedge/causal abaixo |
 | Marcadores absolutos (sempre/nunca)? | **Não funciona.** Folclore |
-| Combinar sinal linguístico + bloco? | **Piora** (−1,8 p.p.). Use o bloco sozinho |
+| Marcadores restritivos (apenas/somente/vedado…)? | Só `exclusivamente` presta (81%). `somente` e `não pode` são nulos |
+| Filtrar itens curtos (≤18 palavras) ajuda? | **Não.** Comprimento é ruído; corta 75% dos casos sem ganho |
+| Combinar sinal linguístico + bloco? | **Piorou** (−1,8 p.p.) — mas isso foi com o sinal fraco antigo. Refazer com hedge/causal |
 | A banca falsifica trocando palavras? | **Não.** Zero pares quase idênticos com diff pequeno |
 | Pontuação, siglas, números? | Nulo, todos testados |
+| Negação, condicional (se/caso), "deve"? | Nulo em 2026, apesar de significativos no treino |
 | Dificuldade da questão? | Impossível — não há taxa de acerto no dataset |
 
-**O achado principal:** o CESPE equilibra C e E dentro de cada bloco de comando. Em 175
-blocos de 4 itens, nenhum teve os quatro ERRADO (esperado 10). Sabendo n−1 do bloco,
-acerta-se o último em 72,7%.
+**Achado 1 — balanceamento por bloco.** O CESPE equilibra C e E dentro de cada bloco de
+comando. Em 175 blocos de 4 itens, nenhum teve os quatro ERRADO (esperado 10). Sabendo n−1
+do bloco, acerta-se o último em 72,7%.
+
+**Achado 2 — hedge e justificativa causal** (`analise_mineracao.py`). Dois marcadores
+estruturais, ambos passando Bonferroni **no held-out de 2026**, não só no treino:
+
+| marcador | treino 2024-25 | 2026 (cego) |
+|---|---|---|
+| *pode, podem, geralmente, normalmente, tipicamente* | 68,0% CERTO (n=431) | 73,3% CERTO (n=75) |
+| *pois, porque, já que, uma vez que, visto que, dado que* | 70,6% ERRADO (n=153) | 80,0% ERRADO (n=55) |
+| os dois no mesmo item | 53,7% | 37,5% (anula) |
+| nenhum dos dois | 50,1% | 50,6% (moeda) |
+
+Regra combinada em 2026: **76,2% de acerto (99/130), cobrindo 19,2% da prova**, IC95
+[68,1%; 82,7%]. Descartei comprimento (vale em toda faixa, e mais forte nas longas),
+disciplina (vale nas 8 maiores) e prova única (vale nos 9 órgãos de 2026 isoladamente).
+Estável no tempo: 68,0% → 69,4% → 76,2%.
+
+Mecanismo, que é por que isso é mais crível que o `exclusivamente`: item com hedge é quase
+infalsificável; item com justificativa causal entrega duas proposições e basta uma ser
+falsa.
+
+**Ressalvas do Achado 2.** (a) As 7 hipóteses estruturais foram escolhidas *depois* de ver
+"pode" no topo da mineração de n-gramas — a evidência limpa são os números de 2026, não os
+do treino. (b) Não contradiz o AUC 0,578: 79% dos itens não têm nenhum dos dois marcadores
+e ali o modelo é moeda; o AUC integra sobre tudo e dilui a cauda confiante.
+
+**Próximos passos naturais:** trigramas e padrões posicionais (a mineração parou em
+bigramas); refazer a interação com bloco; e testar o hedge nas 50 questões fora de TI — se
+é tell de redação da banca e não de conteúdo, deve valer em Português e Economia também.
 
 **Limitação conhecida desse achado:** os blocos vêm **fragmentados** da exportação do
 Qconcursos — um "bloco de 2" costuma ser pedaço de um de 4. Mais dados não consertam isso;
@@ -88,7 +119,18 @@ python analise_gabarito.py                     # marcadores + modelo
 python analise_sequencia.py                    # balanceamento por bloco
 python analise_estrutural.py                   # comprimento e pontuação
 python analise_pares.py                        # pares C/E
+python analise_restritivos.py                  # marcadores restritivos x comprimento
+python analise_mineracao.py                    # mineração de n-gramas + hedge/causal
+python extrair_tema.py --listar                # temas de estudo catalogados
+python extrair_tema.py deep-learning           # recorta um tema + perfil da banca
 ```
+
+**Para instruir o usuário num tema de estudo, use a skill `instrutor-estudos`.** O
+`extrair_tema.py` é a etapa 1 dela. Ao fechar um tema novo, **acrescente-o ao dict `TEMAS`**
+do script — ele acumula.
+
+`analise_restritivos.py` deduplica por texto do item (48 grupos duplicados no dataset) e
+exporta `carregar()`, `z_duas_proporcoes()` e `ic95()` — reuse daí em vez de reimplementar.
 
 ## Estado do repositório
 
