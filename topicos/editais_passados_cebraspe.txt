@@ -1,0 +1,689 @@
+CESPE / CEBRASPE - 2026 - VALEC CARGO 2: ANALISTA – ESPECIALIDADE: ANALISTA DE SISTEMAS 
+Aplicada em 15/03/2026
+
+ANÁLISE DE SISTEMAS: 1 Processos de desenvolvimento de software. 1.1 CMMI-DEV v2.0. 1.2 RUP. 1.3 Scrum
+2020 e metodologias ágeis. 2 Orientação a objetos. 2.1 Conceitos fundamentais, análise, modelagem e
+padrões de projeto (design patterns). 3 Padrões de arquitetura. 3.1 MVC (model view controller). 3.2
+Arquiteturas cliente/servidor, Internet e dispositivos móveis. 3.3 Arquiteturas baseadas em SOA (service
+oriented architecture), API, webservices, microsserviços e mobile. 3.4 Arquiteturas de contêineres (Docker) e
+orquestradores (Kubernetes, Docker Compose). 3.5 Noções de alta disponibilidade de sistemas. 4 Engenharia
+de software. 4.1 Conceitos de engenharia de software. 4.2 Levantamento e análise de requisitos funcionais e
+não funcionais. 4.3 Engenharia de requisitos. 4.4 Análise de negócios. 4.5 Modelagem e documentação de
+sistemas (UML 2 ou superior). 4.6 Qualidade de software. 4.7 Metodologias ágeis: Scrum 2020, XP, Lean. 4.8
+Noções de técnicas e ferramentas de codeless e no-code (incluindo power automate). 5 Linguagens de
+programação. 5.1 Java (versão 6 ou superior). 5.2 Python (versão 3.10.0 ou superior). 5.3 C# (versão 8 ou
+superior). 6 Arquiteturas, práticas e serviços. 6.1 Conceitos básicos e aplicações. 6.2 DesignOps.
+DESENVOLVIMENTO DE SISTEMAS: 1 Desenvolvimento de sistemas. 1.1 Desenvolvimento em linguagens de
+programação Java (versão 6 ou superior), Javascript e COBOL. 1.2 Desenvolvimento para dispositivos móveis
+(Android e iOs). 2 Análise estática de código-fonte: clean code e ferramenta SonarQube. 3 Arquitetura de
+software. 3.1 Interoperabilidade de sistemas. 3.2 Arquitetura e linguagem orientada a serviços. 3.3 Web
+services. 3.4 API. 3.5 Arquitetura e linguagem orientada a objetos. 3.6 Arquitetura de aplicações para
+ambiente web. 3.7 Servidor de aplicações. 3.8 Servidor web. 4 Ambientes Internet, extranet, intranet e portal:
+finalidades, características físicas e lógicas, aplicações e serviços. 5 Padrões XML, XSLT, UDDI, REST e JSON. 6
+DevOps. 7 Ferramenta de gestão da configuração GIT. 7.1 Testes. 7.1.1 Noções de testes de aplicações. 7.1.2
+Testes ágeis. 7.1.3 Teste de usabilidade de software. 7.1.4 Testes automatizados. 7.1.5 Tipos de testes. 7.1.6
+Test-driven development (TDD). 7.1.7 Gestão do ciclo de vida de testes. 7.2 RPA (robotic process automation).
+8 Metodologias ágeis de desenvolvimento. 8.1 Scrum. 8.2 Kanban. 8.3 XP. 9 Padrões de desenvolvimento e
+reúso. 10 Codificação de software (transacionais, analíticos, mobile e API). 11 Metodologia de ponto de
+função. 12 Engenharia de requisitos. 12.1 Classificação de requisitos. 12.2 Processo de engenharia de
+requisitos. 12.3 Técnicas de elicitação de requisitos. 13 Tecnologias e práticas de frontend web. 13.1 HTML,
+CSS, UX, Ajax, frameworks (VueJS e React). 13.2 Padrões de frontend: SPA e PWA. 14 Protocolos HTTPS,
+SSL/TLS. 15 Blockchain. 16 Design de software. 16.1 Arquitetura hexagonal, microsserviços (orquestração de
+serviços e API gateway) e contêineres. 17 Transações distribuídas. 18 User experience (UX). 18.1 Sistemas de
+gestão de conteúdo. 18.1.1 Conceitos básicos e aplicações. 18.1.2 Arquitetura de informação. 18.1.3 Portais
+corporativos: conceitos básicos e aplicações. 18.1.4 Workflow. 18.1.5 Noções de acessibilidade e usabilidade.
+18.1.6 Recomendações W3C para desenvolvimento web (web standards). 18.1.7 Desenho e planejamento de
+interação em aplicações web. 19 Noções de inteligência artificial (IA), análise de dados e big data.
+BANCOS DE DADOS: 1 Fundamentos de bancos de dados. 1.1 Conceitos básicos. 1.2 Arquitetura e estrutura
+de dados. 1.3 Propriedades de banco de dados. 1.4 Abordagem relacional. 1.5 Integridade referencial. 1.6
+SGBD: conceitos, funções e tipos. 2 Modelagem de dados. 2.1 Modelagem conceitual, lógica e física. 2.2
+Normalização de dados. 2.3 Modelagem dimensional. 2.4 Avaliação de modelos de dados. 3 Linguagens de
+banco de dados. 3.1 Linguagem SQL (ANSI). 3.2 Linguagem de definição de dados (DDL). 3.3 Linguagem de
+manipulação de dados (DML). 4 Administração e tecnologias de banco de dados. 4.1 Noções de administração
+de dados e de bancos de dados. 4.2 Arquitetura e políticas de armazenamento de dados. 4.3 Noções de
+otimização de performance em larga escala. 5 Plataformas de SGBD. 5.1 Oracle 21C. 5.2 MySQL. 5.3 ADABAS.
+5.4 MS-SQL Server 2019. 6 Tecnologias e tendências em bancos de dados. 6.1 Banco de dados NoSQL. 6.2
+Banco de dados em memória. 6.3 Data lakes e soluções para big data. 6.4 Técnicas de integração e ingestão
+de dados: ETL/ELT, transferência de arquivos, integração via base de dados. 7 Metadados.
+INTELIGÊNCIA DE NEGÓCIOS (BUSINESS INTELLIGENCE): 1 Conceitos, fundamentos, características, técnicas
+e métodos de business intelligence (BI). 2 Sistemas de suporte à decisão e gestão de conteúdo. 3 Arquitetura
+e aplicações de data warehouse com ETL e OLAP. 4 Definições e conceitos de data warehouse e data mining.
+5 Visualização de dados: BD individuais e cubos. 6 Técnicas de modelagem e otimização de bases de dados
+multidimensionais. 7 Mapeamento das fontes de dados: técnicas para coleta de dados. 8 Ecossistema de big
+data Apache Hadoop; arquitetura e análise de requisitos para sistemas analíticos. 9 Álgebra relacional e SQL
+(padrão ANSI). 10 Banco de dados NoSQL. 11 Visualização e análise exploratória de dados. 11.1 Ferramentas
+de criação de dashboards (Qlik, MicroStrategy Dossiê, Tableau e Pentaho). 11.2 Storytelling. 11.3 Elaboração
+de painéis e dashboard. 11.4 Elaboração de relatórios analíticos.
+SEGURANÇA DA INFORMAÇÃO: 1 Gestão de segurança da informação: NBR ISO/IEC 27001 e NBR ISO/IEC
+27002. 2 Métodos de autenticação. 2.1 Autenticação de dois fatores (2FA), baseada em biometria, por token
+e certificados. 2.2 Protocolos de autenticação: OAuth 2.0, OpenID Connect e JWT (JSON Web Tokens). 3
+Ameaças e vulnerabilidades em aplicações: injection (SQL, LDAP), cross-site scripting (XSS), quebra de
+autenticação e gerenciamento de sessão, referência insegura a objetos, cross-site request forgery,
+armazenamento inseguro de dados criptografados. 4 Segurança de aplicativos web: conceitos de segurança
+de aplicativos web, análise de vulnerabilidades em aplicações web, metodologia open web application
+security project (OWASP), técnicas de proteção de aplicações web. 5 Prevenção e combate a ataques a redes
+de computadores, como DDoS, DoS, DNS spoofing, eavesdropping, phishing, brute force, port scanning. 6
+Criptografia e proteção de dados em trânsito e em repouso; sistemas criptográficos simétricos e assimétricos
+e principais protocolos. 7 Assinatura e certificação digital. 8 Gestão de riscos e continuidade de negócio:
+norma NBR ISO/IEC 27005. 9 Lei nº 13.709/2018 e suas alterações (Lei Geral de Proteção de Dados Pessoais).
+GOVERNANÇA DE TI: 1 Governança corporativa de TI (COBIT 2019, ISO/IEC 38500). 2 Gestão de riscos de TI
+(ISO 31000, COSO). 3 Gestão de serviços de TI (ITIL v4). 4 Gestão de projetos e metodologias ágeis (PMBOK,
+SCRUM, Kanban). 5 Planejamento estratégico de TI (PETI, PDTI). 6 Gestão de processos (BPMN, melhoria
+contínua). 7 Compliance e conformidade normativa. 8 Indicadores de desempenho (KPIs, BSC). 9
+Cibersegurança e continuidade de negócios (ISO 27001/22301, 27002, NIST).
+FISCALIZAÇÃO DE CONTRATOS DE TI: 1 Gestão de contratação de soluções de TI. 2 Legislação aplicável à
+contratação de bens e serviços de TI (incluindo suas alterações). 2.1 Lei nº 14.133/2021 (Nova Lei de
+Licitações e Contratos). 2.2 Instrução Normativa SGD/SEDGG/ME nº 94/2022. 2.3 Instrução Normativa
+SEGES/ME nº 65/2021. 3 Elaboração e fiscalização de contratos de tecnologia da informação. 3.1 Critérios de
+remuneração por esforço versus produto. 3.2 Cláusulas e indicadores de nível de serviço. 3.3 Papel do
+fiscalizador do contrato. 3.4 Papel do preposto da contratada. 3.5 Acompanhamento da execução contratual.
+3.6 Registro e notificação de irregularidades. 3.7 Definição e aplicação de penalidades e sanções
+administrativas. 3.8 Contratações de serviços de TI baseadas em unidade de serviço técnico (UST), em pontos
+de função (PF) e em postos de trabalho com níveis de serviço.
+
+
+
+CARGO 2: ANALISTA AMBIENTAL – ESPECIALIDADE: ANÁLISE DE SISTEMAS
+Aplicada em 29/03/2026
+
+CARGO 2: ANALISTA AMBIENTAL – ESPECIALIDADE: ANÁLISE DE SISTEMAS
+ANÁLISE DE SISTEMAS: 1 Processos de desenvolvimento de software. 1.1 Scrum 2020 e metodologias ágeis.
+2 Orientação a objetos. 2.1 Conceitos fundamentais, análise, modelagem e padrões de projeto (design
+patterns). 3 Padrões de arquitetura. 3.1 MVC (model view controller). 3.2 Arquiteturas cliente/servidor,
+Internet e dispositivos móveis. 3.3 Arquiteturas baseadas em SOA (service oriented architecture), API,
+webservices, microsserviços e mobile. 3.4 Arquiteturas de contêineres (Docker) e orquestradores
+(Kubernetes, Docker Compose). 3.5 Noções de alta disponibilidade de sistemas. 4 Engenharia de software.
+4.1 Conceitos de engenharia de software. 4.2 Levantamento e análise de requisitos funcionais e não
+funcionais. 4.3 Engenharia de requisitos. 4.4 Modelagem e documentação de sistemas (UML 2 ou superior).
+4.5 Qualidade de software. 4.6 Noções de técnicas e ferramentas de codeless e no‐code (incluindo Power
+Automate). 5 Linguagens de programação. 5.1 Java (versão 6 ou superior). 5.2 Python (versão 3.10.0 ou
+superior). 6 Sistemas de gestão de conteúdo. 6.1 Conceitos básicos e aplicações. 6.2 Arquitetura de
+informação. 6.3 Workflow. 6.4 Noções de acessibilidade e usabilidade. 6.5 Recomendações W3C para
+desenvolvimento web (web standards). 6.6 Desenho e planejamento de interação em aplicações web. 6.7
+Noções de user eXperience (UX). 7 Arquiteturas, práticas e serviços. 7.1 Conceitos básicos e aplicações. 8
+Noções de inteligência artificial (IA).
+REFERÊNCIAS BIBLIOGRÁFICAS:
+SCHWABER, K.; SUTHERLAND, J. Guia Scrum 2020. Disponível em:
+https://scrumguides.org/docs/scrumguide/v2020/2020‐Scrum‐Guide‐PortugueseBR‐3.0.pdf.
+PRESSMAN, R.; MAXIM, B. Engenharia de software. 9. ed. Porto Alegre: AMGH, 2021.
+BRITO JÚNIOR, Edson. Engenharia de requisitos e modelagem de software. Curitiba: Appris, 2022.
+KHONONOV, Vlad. Aprenda Domain‐Driven Design: alinhando arquitetura de software e estratégia de
+negócios. Rio de Janeiro: Alta Books, 2022.
+FORD, N.; RICHARDS, M.; SADALAGE, P.; DEHGHANI, Z. Arquitetura de software: as partes difíceis. São Paulo:
+Alta Books, 2024.
+MACHADO, R. Docker para desenvolvedores. São Paulo: Novatec, 2022.
+RAMALHO, L. Python fluente. 2. ed. São Paulo: Novatec, 2023.
+REZENDE, Denis Alcides. Análise e modelagem de sistemas: técnicas, conceitos e práticas. São Paulo: Atlas,
+2021.
+NORMAN, D. A. O design do dia a dia. Rio de Janeiro: Rocco, 2021.
+GUEDES, L. G. R.; CARVALHO, E. J. M. Fundamentos da programação Java. São Paulo: Viena, 2023.
+FERREIRA, Pedro Paulo Lopes. Power Automate: primeiros passos no universo da automação. E‐book, 2024.
+REZENDE, Denis Alcides. Planejamento de sistemas de informação e informática: guia prático para planejar a
+tecnologia da informação integrada ao planejamento estratégico das organizações. São Paulo: Atlas, 2010.
+FACELI, Katti et al. Inteligência artificial: uma abordagem de aprendizado de máquina. 3. ed. Rio de Janeiro:
+LTC, 2025.
+ANÁLISE DE DADOS E GEOTECNOLOGIAS APLICADAS A SISTEMAS AMBIENTAIS: 1 Dado, informação,
+conhecimento e inteligência. 1.1 Dados estruturados e não estruturados. 1.2 Dados abertos. 1.3 Coleta,
+tratamento, armazenamento, integração e recuperação de dados. 2 Uso de banco de dados relacionais na
+análise de dados. 2.1 Conceitos básicos. 2.2 Tabelas, visões (views) e índices. 2.3 Chaves e relacionamentos.
+3 Modelagem dimensional aplicada à análise de dados. 4 Mineração de dados. 4.1 Modelo de referência
+CRISP‐DM. 4.2 Técnicas para pré‐processamento de dados. 4.3 Técnicas e tarefas de mineração de dados. 4.4
+Classificação. 4.5 Regras de associação. 4.6 Análise de agrupamentos (clusterização). 4.7 Detecção de
+anomalias. 4.8 Modelagem preditiva. 4.9 Aprendizado de máquina. 4.10 Mineração de texto. 5 Big data. 5.1
+Conceito, premissas e aplicação. 6 Visualização e análise exploratória de dados (Power BI e Tableau). 7
+Ferramentas de apoio à análise de dados. 7.1 Planilhas eletrônicas, incluindo automação com VBA. 7.2
+Linguagem SQL aplicada à análise de dados: Python, R. 8 Geotecnologias aplicadas a sistemas ambientais. 8.1
+Sistemas de Informação Geográfica (SIG/GIS) e aplicações orientadas a serviços. 8.2 Integração de dados
+geoespaciais em bancos de dados espaciais (PostGIS, Spatialite). 8.3 Sensoriamento remoto aplicado ao
+monitoramento ambiental. 8.4 Processamento digital de imagens (PDI), índices espectrais (NDVI, EVI, NBR) e
+análise automatizada por inteligência artificial. 8.5 Infraestrutura Nacional de Dados Espaciais (INDE) e
+padrões OGC (WMS, WFS, WCS). 8.6 Interoperabilidade entre sistemas ambientais e plataformas
+geoespaciais (INPE, ANA, IBAMA). 8.7 Arquitetura de sistemas ambientais para licenciamento, fiscalização e
+monitoramento.
+REFERÊNCIAS BIBLIOGRÁFICAS:
+FACELI, K.; LORENA, A. C.; GAMA, J.; CARVALHO, A. C. Inteligência artificial: uma abordagem de aprendizado
+de máquina. 3. ed. Rio de Janeiro: LTC, 2025.
+CAMARGO, E.; SANTOS, M. Python e R para o cientista de dados moderno. São Paulo: Novatec, 2023.
+SILBERSCHATZ, Abraham; KORTH, Henry; SUDARSHAN, S. Sistema de banco de dados. 7. ed. Rio de Janeiro:
+LTC, 2021.
+MALASPINA, C. Power BI: do BI até os dashboards. São Paulo: Senac São Paulo, 2024.
+MOLLICA, S. Aprendendo Tableau Desktop – edição 2023: aprenda a usar a mais poderosa ferramenta para
+análise visual de dados. SphaeraData, 2024.
+CHAMON, José Eduardo. Excel com VBA na prática. São Paulo: Érica, 2019.
+CÂMARA, Gilberto; DAVIS, Clodoveu; MONTEIRO, Antonio Miguel Vieira. Introdução à Ciência da
+Geoinformação. São José dos Campos: INPE, 2001. Disponível em:
+http://www.dpi.inpe.br/gilberto/livro/introd/.
+JENSEN, J. R. Sensoriamento Remoto do Ambiente: uma perspectiva em recursos terrestres. 2. ed. São Paulo:
+Parêntese, 2009.
+LONGLEY, Paul A. et al. Sistemas e Ciência da Informação Geográfica. 3. ed. Porto Alegre: Bookman, 2013.
+MENESES, Paulo Roberto; ALMEIDA, Tati de (Org.). Introdução ao processamento de imagens de
+sensoriamento remoto. Brasília: UnB/CNPq, 2012.
+SILVA, J. X.; ZAIDAN, R. T. Geoprocessamento e Análise Ambiental: aplicações. 2. ed. Rio de Janeiro: Bertrand
+Brasil, 2004.
+BRASIL. Lei n.º 6.938, de 31 de agosto de 1981. Dispõe sobre a Política Nacional do Meio Ambiente, seus fins
+e mecanismos de formulação e aplicação. Diário Oficial da União, Brasília, DF, 1981.
+BRASIL. Lei n.º 9.605, de 12 de fevereiro de 1998. Dispõe sobre as sanções penais e administrativas derivadas
+de condutas e atividades lesivas ao meio ambiente. Diário Oficial da União, Brasília, DF, 1998.
+BRASIL. Ministério do Meio Ambiente. Manual de Normas e Procedimentos para Licenciamento Ambiental
+no Setor de Extração Mineral. Brasília: MMA/IBAMA, 2001.
+FIORILLO, C. A. P. Curso de Direito Ambiental Brasileiro. 22. ed. São Paulo: Saraiva, 2022.
+MACHADO, P. A. L. Direito Ambiental Brasileiro. 28. ed. São Paulo: Malheiros, 2020.
+MILARÉ, É. Direito do Ambiente: a gestão ambiental em foco. 10. ed. São Paulo: Revista dos Tribunais, 2015.
+TRENNEPOHL, Terence. Infrações contra o meio ambiente: multas e outras sanções administrativas. 5. ed.
+São Paulo: Fórum, 2019.
+BANCOS DE DADOS: 1 Fundamentos de banco de dados. 1.1 Conceitos básicos. 1.2 Arquitetura e estrutura
+de dados. 1.3 Propriedades de banco de dados. 1.4 Abordagem relacional. 1.5 Integridade referencial. 1.6
+SGBD: conceitos, funções e tipos. 2 Modelagem de dados. 2.1 Modelagem conceitual, lógica e física. 2.2
+Normalização de dados. 2.3 Modelagem dimensional. 2.4 Avaliação de modelos de dados. 3 Linguagens de
+banco de dados. 3.1 Linguagem SQL (ANSI). 3.2 Linguagem de definição de dados (DDL). 3.3 Linguagem de
+manipulação de dados (DML). 4 Administração e tecnologias de banco de dados. 4.1 Noções de administração
+de dados e de banco de dados. 4.2 Arquitetura e políticas de armazenamento de dados. 4.3 Noções para
+otimização de performance em larga escala. 5 Plataformas de SGBD. 5.1 Oracle 21C. 5.2 MySQL. 5.3 MS‐SQL
+Server 2019. 6 Tecnologias e tendências em banco de dados. 6.1 Banco de dados NoSQL. 6.2 Banco de dados
+em memória. 6.3 Data lakes e soluções para big data. 6.4 Técnicas de integração e ingestão de dados
+(ETL/ELT, transferência de arquivos, integração via base de dados). 7 Metadados. 8 Gestão e Tratamento de
+Dados Ambientais. 8.1 Modelagem e armazenamento de dados ambientais estruturados e não estruturados.
+8.2 Data lakes e big data aplicados a séries temporais ambientais. 8.3 Técnicas de ETL/ELT para consolidação
+de bases ambientais.
+REFERÊNCIAS BIBLIOGRÁFICAS:
+TETILA, Everton Castelão. Banco de dados relacional: arquitetura, modelo entidade‐relacionamento (ER),
+linguagem SQL e normalização de dados. Curitiba: Appris, 2022.
+ZHAO, Alice. SQL guia prático: um guia para o uso de SQL. São Paulo: Novatec, 2023.
+DATE, C. J. Introdução a sistemas de banco de dados. 8. ed. Rio de Janeiro: LTC, 2004.
+MORELLI, Eduardo T. Oracle DBA essencial – Volume 1: SQL. São Paulo: Brasport, 2009.FEITOSA, Marcio Porto.
+MongoDB: o banco de dados NoSQL mais utilizado da atualidade. [S.l.]: Clube de Autores, 2023.
+KUHN, Darl. Expert Oracle database architecture. 4. ed. Rio de Janeiro: Casa do Código, 2021. ISBN 978‐85‐
+5519‐177‐0.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO 19115:2019 ‐‐ Informação geográfica ‐‐
+Metadados. Rio de Janeiro: ABNT, 2019.
+KLEPPMANN, M. Designing Data‐Intensive Applications: The Big Ideas Behind Reliable, Scalable, and
+Maintainable Systems. 1. ed. São Paulo: Casa do Código, 2017.
+MACHADO, F. N. R. Data Lake: repositório de dados para inovação digital. São Paulo: Novatec, 2023.
+GOVERNANÇA DE TI: 1 Governança corporativa de TI (COBIT 2019, ISO/IEC 38500). 2 Gestão de riscos de TI
+(ISO 31000, COSO). 3 Gestão de serviços de TI (ITIL v4). 4 Planejamento estratégico de TI (PETI, PDTI). 5
+Contratações de TI no setor público. 6 Gestão de processos (BPMN, melhoria contínua). 7 Compliance e
+conformidade normativa. 8 Indicadores de desempenho (KPIs, BSC). 9 Cibersegurança e continuidade de
+negócios (ISO 27001/22301, 27002, NIST).
+REFERÊNCIAS BIBLIOGRÁFICAS:
+RIBEIRO, Jean. Cobit 2019 – Foundation: seu guia essencial para o exame de certificação: descomplicando a
+governança de I&T para sua aprovação. Publicação independente, 2025.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO/IEC 38500:2018 – Tecnologia da informação
+– Governança de TI para a organização. Rio de Janeiro: ABNT, 2018.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO 31000:2018 – Gestão de riscos – Diretrizes.
+Rio de Janeiro: ABNT, 2018.
+AXELOS. ITIL Foundation: ITIL 4 Edition. Tradução para o português. London: TSO, 2019.
+BRASIL. Instrução Normativa SGD/ME n.º 94, de 23 de dezembro de 2022. Dispõe sobre o processo de
+contratação de soluções de Tecnologia da Informação e Comunicação – TIC pelos órgãos e entidades
+integrantes do Sistema de Administração dos Recursos de Tecnologia da Informação – SISP do Poder
+Executivo Federal. Diário Oficial da União, Brasília, DF, 23 dez. 2022.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO/IEC 27001:2022 – Segurança da informação,
+segurança cibernética e proteção da privacidade – Sistemas de gestão de segurança da informação –
+Requisitos. Rio de Janeiro: ABNT, 2022.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO/IEC 27002:2022 – Segurança da informação,
+segurança cibernética e proteção da privacidade – Controles de segurança da informação. Rio de Janeiro:
+ABNT, 2022.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR ISO 22301:2020 – Segurança e resiliência –
+Sistemas de gestão de continuidade de negócios – Requisitos. Rio de Janeiro: ABNT, 2020.
+SILVA, Jonata. Iniciando na cibersegurança: conceitos básicos sobre cibersegurança. [S.l.]: Amazon Serviços
+de Varejo do Brasil, 2023.
+BRASIL. Secretaria de Governo Digital. Guia de Elaboração de PDTI. Brasília: SGD/ME, 2020.
+BRASIL. Ministério da Economia. Secretaria de Gestão. Guia Prático de Gestão de Processos. Brasília, DF:
+Ministério da Economia, 2024.
+FERNANDES, Aguinaldo Aragon; ABREU, Vladimir Ferraz de. Implantando a Governança de TI: da estratégia à
+gestão de processos e serviços. 4. ed. Rio de Janeiro: Brasport, 2014.
+KAPLAN, Robert; NORTON, David. Mapas Estratégicos: convertendo ativos intangíveis em resultados
+tangíveis. Rio de Janeiro: Elsevier, 2018.
+AUDITORIA EM SISTEMAS DE TECNOLOGIA DA INFORMAÇÃO: 1 Auditoria de sistemas de informação. 2
+Controle gerais e controles de aplicação em TI. 3 Normas e boas prática de auditoria de TI: ISACA, ITAF, ISSAI
+5300. 4 Análise de dados aplicada à auditoria. 5 TI corporativa. 5.1 Infraestrutura, desenvolvimento e suporte.
+5.2 Arquitetura de computadores e sistemas operacionais. 5.3 Redes de computadores e protocolos: TCP/IP,
+DNS, VPN. 5.4 Administração de sistemas (Windows, Linux, Active Directory). 5.5 Desenvolvimento de
+software (.NET, frameworks e bibliotecas). 5.6 Segurança da informação (aspectos técnicos: firewall,
+criptografia, autenticação). 5.7 DevOps e práticas de integração e entrega contínua (CI/CD), incluindo
+containers (Docker, Kubernetes). 5.8 Cloud computing (AWS, Azure, GCP, noções de IaaS/PaaS/SaaS). 5.9
+Versionamento de código (Git, GitHub/GitLab).
+REFERÊNCIAS BIBLIOGRÁFICAS:
+IMONIANA, Joshua Onome. Auditoria de Sistemas de Informação. 3. ed. São Paulo: Atlas, 2016.
+OLIVEIRA, Derlane Maia; CASTELO, Samuel Leite. Auditoria de Sistema de Informação. Fortaleza: EdUECE,
+2024. Disponível em:
+https://educapes.capes.gov.br/bitstream/capes/1130784/2/Auditoria%20de%20Sistema%20de%20Informa
+%C3%A7%C3%A3o.pdf.
+
+
+
+CESPE / CEBRASPE - 2026 - TCE-RN - Auditor de Controle Externo - Especialidade: Tecnologia da Informação
+Aplicada em 12/04/2026
+
+
+CARGO 4: ANALISTA ADMINISTRATIVO – ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO
+(DESENVOLVIMENTO DE SISTEMAS E INTELIGÊNCIA DA INFORMAÇÃO)
+ENGENHARIA DE DADOS: 1 Dado, informação, conhecimento e inteligência. 1.1 Dados estruturados e não
+estruturados. 1.2 Dados abertos. 1.3 Coleta, tratamento, armazenamento, integração e recuperação de
+dados. 1 Banco de dados. 1.1 Conceitos básicos. 1.2 Arquitetura. 1.3 Estrutura de dados. 1.4 Modelagem e
+normalização de dados. 1.5 Ingestão e armazenamento de grande quantidade de dados (big data). 1.6 Banco
+de dados NoSQL. 2 Modelagem de dados (conceitual, lógica e física). 3 Abordagem relacional. 4 Normalização
+das estruturas de dados. 5 Integridade referencial. 6 Modelagem dimensional. 7 Linguagem de consulta
+estruturada (SQL). 8 Linguagem de definição de dados (DDL). 9 Linguagem de manipulação de dados (DML).
+10 Administração de banco de dados. 10.1 Noções de administração de dados e de banco de dados. 10.2
+Arquitetura e políticas de armazenamento de dados. 10.3 Noções de otimização de performance em larga
+escala. 11 Técnicas de integração e ingestão de dados (ETL/ELT, transferência de arquivos, integração via base
+de dados).
+ENGENHARIA DE SOFTWARE: 1 Conceitos e técnicas do projeto de software. 2 Processo interativo e
+incremental. 3 Práticas ágeis de desenvolvimento de software. 4 Elicitação e gerenciamento de requisitos.
+4.1 Requisitos e experiência do usuário. 4.2 Histórias do usuário. 4.3 Critérios de aceitação. 4.4 Prototipação.
+4.5 Projeto centrado no usuário de software. 4.6 Storytelling. 5 Práticas ágeis. 5.1 Minimum viable product
+(MVP). 5.2 Gerenciamento de produtos com métodos ágeis: Scrum e Kanban. 6 Testes de software. 6.1
+Unitário, integração, funcional, aceitação, desempenho, carga, vulnerabilidade. 6.2 Ferramentas para
+automatização de testes. 6.3 Análise estática de código e cobertura (SonarQube). 7 Métricas de software. 8.
+DevOps e integração contínua. 8.1 Pipelines de CI/CD. 8.2 Build, testes e deploy automatizados. 8.3 Docker e
+orquestração com Kubernetes. 8.4 Monitoramento e observabilidade.
+ANÁLISE DE DADOS: 1 Uso de banco de dados relacionais na análise de dados. 2 Modelagem dimensional
+aplicada à análise de dados. 3 Mineração de dados. 3.1 Modelo de referência CRISP-DM. 3.2 Técnicas para
+pré-processamento de dados. 3.3 Técnicas e tarefas de mineração de dados. 3.4 Classificação. 3.5 Regras de
+associação. 3.6 Análise de agrupamentos (clusterização). 3.7 Detecção de anomalias. 3.8 Modelagem
+preditiva. 3.9 Mineração de texto. 4 Visualização e análise exploratória de dados. 5 Ferramentas de apoio à
+análise de dados. 5.1 Planilhas eletrônicas. 5.2 Linguagem aplicada à análise de dados: Python, R. 5.3
+Ferramenta SAS.
+INTELIGÊNCIA ARTIFICIAL: 1 Inteligência artificial: fundamentos e aplicações. 2 Aprendizado de máquina. 3
+IA generativa. 4 Redes Neurais e Deep Learning. Arquiteturas de redes neurais, Frameworks, técnicas de
+treinamento e aplicações. 5 Processamento de linguagem natural. Modelos, pré-processamento, agentes
+inteligentes e sistemas multiagentes. 6 Arquitetura e engenharia de sistemas de IA. MLOps. Deploy de
+modelos. Integração com computação em nuvem. 7 Ética, Transparência e Responsabilidade em IA. 8
+Explicabilidade e interpretabilidade de modelos. 9 Viés algorítmico e discriminação.
+ARQUITETURA DE SOFTWARE: 1 Arquitetura de aplicações. 2 Padrão arquitetural model-view-controller
+(MVC). 3 Sistemas de N camadas; microsserviço. 4 Arquitetura orientada a eventos; refatoração e
+modernização de aplicações. 5 APIs, arquitetura cloud native. 6 Padrões de design de software. 7 Técnicas de
+componentização de software. 8 Barramento de serviços corporativos (ESB); interoperabilidade entre
+aplicações. 9 API Gateway. 10 Noções de servidores de aplicações. 11 Conteinerização de aplicação. 12
+Serviços de mensageria. 13 Padrões: SOAP, REST, gRPC, XML, XSLT, UDDI, WSDL, JSON, RMI, XML-
+HTTPRequest. 14 Gerência de configuração de software (GIT). 15 Arquitetura de sistemas web e web
+standards (W3C). 16 Arquitetura de soluções mobile. 17 Padrões de projeto. 18 Autenticação única (single
+sign-on).
+GESTÃO E GOVERNANÇA DE TI: 1 Governança corporativa de TI (COBIT 2019, ISO/IEC 38500). 2 Gestão de
+riscos de TI (ISO 31000, COSO). 3 Gestão de serviços de TI (ITIL v4). 4 Gestão de projetos e metodologias ágeis
+(PMBOK 7 ª edição, SCRUM, Kanban). 5 Planejamento estratégico de TI (PETI, PDTI). 6 Contratações de TI no
+setor público. 7 Gestão de processos (BPMN, melhoria contínua). 8 Compliance e conformidade normativa. 9
+Planejamento e gestão estratégicos de TI: PETI, PDTI e Indicadores de desempenho (KPIs, BSC). 10
+Cibersegurança e continuidade de negócios (ISO 27001/22301, 27002, NIST). 11 Lei nº 12.527/2011 (Lei de
+Acesso à Informação). 12 Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.719/2018). 13
+Governança de dados por meio da metodologia do DAMA-DMBoK (data management body of knowledge).
+CONTRATAÇÕES DE TI: 1 Gestão de contratação de soluções de TI. 2 Legislação aplicável à contratação de
+bens e serviços de TI e suas alterações. 2.1 Lei nº 14.133/2021. 2.2 Instrução Normativa SGD/ME nº 94/2022.
+2.3 Instrução Normativa SEGES/ME nº 65/2021.
+
+CARGO 5: ANALISTA ADMINISTRATIVO – ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO
+(INFRAESTRUTURA, SEGURANÇA E SUPORTE)
+SEGURANÇA DA INFORMAÇÃO: 1 Conceitos básicos: confidencialidade, integridade, disponibilidade,
+autenticidade e não repúdio. 2 Métodos de autenticação e autorização: autenticação de múltiplos fatores
+(MFA), protocolos de autenticação — OAuth 2.0, OpenID Connect e JWT (JSON Web Tokens). 3 Ameaças e
+vulnerabilidades em aplicações: injection (SQL, LDAP), cross-site scripting (XSS), quebra de autenticação e
+gerenciamento de sessão, referência insegura a objetos, cross-site request forgery, armazenamento inseguro
+de dados criptografados. 4 Segurança de aplicativos web: conceitos de segurança de aplicativos web, análise
+de vulnerabilidades em aplicações web, metodologia open web application security project (OWASP), técnicas
+de proteção de aplicações web. 5 Prevenção e combate a ataques a redes de computadores, como DDoS,
+DoS, DNS spoofing, eavesdropping, phishing, brute force, port scanning. 6 Criptografia e proteção de dados
+em trânsito e em repouso; sistemas criptográficos simétricos e assimétricos e principais protocolos. 7
+Tecnologias de segurança: firewalls, sistemas de detecção e prevenção de intrusões, antivírus, antispam. 8
+Assinatura e certificação digital. 9 Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais) e suas
+alterações.
+INFRAESTRUTURA EM TI: 1 Redes de computadores. 2 Endereçamento e protocolos da família TCP/IP. 3
+Gerenciamento de redes TCP/IP. 3.1 Arquitetura de gerenciamento, SMI, SNMP e MIB. 4 Redes Locais e de
+longa distância. 4.1 MPLS; redes cabeadas, redes sem fio (padrões 802.11, protocolos 802.1x, EAP, WEP, WPA
+e WPA2). 4.2 Noções de routing e switching. 5 Segurança em redes de computadores. 5.1 Prevenção e
+tratamento de incidentes; dispositivos de segurança (firewalls, IDS, IPS, proxies, NAT e VPN); tipos de ataques
+(spoofing, flood, DoS, DDoS, phishing); malwares (vírus de computador, cavalo de Troia, adware, spyware,
+backdoors, keylogger, worms, ransonware). 6 Criptografia. 6.1 Conceitos básicos e aplicações; protocolos
+criptográficos; criptografia simétrica e assimétrica; principais algoritmos; assinatura e certificação digital. 7
+Sistemas operacionais: fundamentos; gestão de processos; gestão de memória; gestão de entrada e saída;
+instalação, configuração e administração de sistemas operacionais Windows Server e Linux. 8 serviços de
+diretório: Active Directory e LDAP; interoperabilidade. 9 Cloud computing; virtualização. 10 Servidores de
+aplicação: conceitos básicos; noções de administração; topologia típica de ambientes com alta
+disponibilidade e escalabilidade; balanceamento de carga, fail-over e replicação de estado; técnicas para
+detecção de problemas e otimização de desempenho. 11 Tecnologias, arquitetura e gestão de data center e
+ambientes de missão crítica 11.1 Conceitos básicos; serviços de armazenamento, padrões de disco e de
+interfaces; RAID; tecnologias de armazenamento NAS e SAN; tecnologias de backup; deduplicação. 12
+Conteinerização de aplicações e DeVOps.
+COMPUTAÇÃO EM NUVEM: 1 Fundamentos de computação em nuvem. 1.1 Modelos de serviço: IaaS, PaaS,
+SaaS. 1.2 Modelos de implantação: nuvem pública, privada, híbrida. 1.3 Arquitetura orientada a serviços
+(SOA) e microsserviços. 1.4 Elasticidade, escalabilidade e alta disponibilidade. 2 Plataformas e serviços de
+nuvem: AWS, Microsoft Azure e Google Cloud Platform. 3 Arquitetura de soluções em nuvem. 3.1 Design de
+sistemas distribuídos resilientes. 3.2 Arquiteturas serverless e event-driven. 3.3 Balanceamento de carga e
+auto escalonamento. 3.4 Contêineres e orquestração (Docker, Kubernetes). 4 Redes e segurança em nuvem.
+4.1 VPNs, subredes, gateways e grupos de segurança. 4.2 Gestão de identidade e acesso (IAM, RBAC, MFA).
+4.3 Criptografia em trânsito e em repouso (TLS, KMS). 4.4 Zero trust architecture em ambientes de nuvem.
+4.5 VPNs site-to-site, Direct Connect, ExpressRoute. 5 DevOps, CI/CD e infraestrutura como Código (IaC). 5.1
+Ferramentas: Terraform. 5.2 Pipelines de integração e entrega contínua (Jenkins, GitHub Actions). 5.3
+Observabilidade: monitoramento, logging, tracing (CloudWatch, Azure Monitor, GCloud Monitoring). 6
+Governança, compliance e custos. 6.1 Gerenciamento de custos e otimização de recursos. 6.2 Políticas de uso
+e governança em nuvem (tagueamento, cotas, limites). 6.3 Conformidade com normas e padrões (ISO/IEC
+27001, NIST 800-53, LGPD). 6.4 FinOps. 7 Armazenamento e processamento de dados. 7.1 Tipos de
+armazenamento: objetos, blocos, arquivos. 7.2 Data Lakes e processamento distribuído. 7.3 Integração com
+big data e IA. 8 Migração e modernização de aplicações. 8.1 Estratégias de migração. 8.2 Ferramentas de
+migração (AWS Migration Hub, Azure Migrate, GCloud Migration Center). 9 Multicloud: arquiteturas
+multicloud e híbridas; nuvem soberana e soberania de dados. 10 Normas sobre computação em nuvem do
+governo federal.
+GESTÃO E GOVERNANÇA DE TI: 1 Governança corporativa de TI (COBIT 2019, ISO/IEC 38500). 2 Gestão de
+riscos de TI (ISO 31000, COSO). 3 Gestão de serviços de TI (ITIL v4). 4 Gestão de projetos e metodologias ágeis
+(PMBOK 7 ª edição, SCRUM, Kanban). 5 Planejamento estratégico de TI (PETI, PDTI). 6 Contratações de TI no
+setor público. 7 Gestão de processos (BPMN, melhoria contínua). 8 Compliance e conformidade normativa. 9
+Planejamento e gestão estratégicos de TI: PETI, PDTI e Indicadores de desempenho (KPIs, BSC). 10
+Cibersegurança e continuidade de negócios (ISO 27001/22301, 27002, NIST). 11 Lei nº 12.527/2011 (Lei de
+Acesso à Informação). 12 Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.719/2018). 13
+Governança de dados por meio da metodologia do DAMA-DMBoK (data management body of knowledge).
+CONTRATAÇÕES DE TI: 1 Gestão de contratação de soluções de TI. 2 Legislação aplicável à contratação de
+bens e serviços de TI e suas alterações. 2.1 Lei nº 14.133/2021. 2.2 Instrução Normativa SGD/ME nº 94/2022.
+2.3 Instrução Normativa SEGES/ME nº 65/2021.
+
+
+CESPE / CEBRASPE - 2026 - FUNPRESP-JUD - Analista de Tecnologia da Informação
+Aplicada em 28/06/2026
+
+EMPREGO 9: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - ESPECIALIDADE: CIÊNCIA DE
+DADOS E INOVAÇÃO
+ESTATÍSTICA E CIÊNCIA DE DADOS: 1 Modelagem estatística de dados: técnicas de modelagem
+estatística, incluindo regressão, análise de sobrevivência e séries temporais. 2 Linguagens de
+programação: Python e R para desenvolvimento de algoritmos e análises estatísticas. 3 Desenvolvimento
+de projetos digitais. 4 Banco de dados SQL. 5 Modelagem de bancos de dados: modelagem de dados;
+normalização; modelagem dimensional; criação de esquemas de banco de dados eficientes. 6 Machine
+learning: algoritmos de aprendizado supervisionado e não supervisionado; bibliotecas de machine
+learning; técnicas de modelagem preditiva para prever tendências e comportamentos em grandes
+conjuntos de dados. 7 Análise quantitativa. 8 Manipulação e limpeza de dados. 9 Visualização de dados:
+gráficos e dashboards.
+INOVAÇÃO: 1 Conceitos, fundamentos, características, técnicas e métodos de business
+intelligence (BI). 2 Sistemas de suporte a decisão e gestão de conteúdo. 3 Inovação e design thinking. 4
+Gestão de projetos: experiência com metodologias ágeis (Scrum e Kanban) e ferramentas de gestão de
+projetos (Trello e Planner). 5 Data analytics. 6 Ferramentas de análise de dados: Tableau, Power BI e
+linguagens de programação (Python e R). 7 Transformação digital. 8 Marketing e comunicação: suporte
+para estratégias de comunicação e marketing inovadoras, utilizando mídias digitais e técnicas de
+storytelling para engajar e direcionar ações ao público‐alvo. 9 User experience (UX).
+SEGURANÇA DA INFORMAÇÃO: 1 Segurança da informação. 1.1 Conceitos de segurança da
+informação. 1.2 Tipos de ataques. 1.3 Mecanismos de segurança. 1.4 Classificação de informações. 1.5
+Princípios de segurança da informação. 1.5.1 Confidencialidade. 1.5.2 Integridade. 1.5.3 Disponibilidade. 1.5.4
+Não repúdio. 1.5.5 Privacidade. 1.6 Controle de acesso. 1.7 Segurança física e lógica.
+PROTEÇÃO DE DADOS E PRIVACIDADE: 1 Lei nº 13.709/2018 (Lei geral de proteção de dados
+pessoais (LGPD)). 2 Tratamento de Dados Pessoais no Poder Público, conforme orientação da ANPD
+(disponível em https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/documentos-de-
+publicacoes/guia-poderpublico-anpd-versao-final.pdf). 3 Princípios do Privacy by Design.
+INTELIGÊNCIA ARTIFICIAL E CIÊNCIA DE DADOS: 1 Noções de inteligência artificial (IA). 1.1
+Conceitos básicos, principais tipos e modelos. 1.2 Principais aplicações em análise de dados. 2 Ciência de
+dados. 2.1 Big data. 2.1.1 Fundamentos. 2.1.2 Armazenamento de big data. 2.1.3 Pipeline de dados. 2.1.4
+Processamento distribuído. 2.1.5 Conceitos de data lake. 2.2 Armazenamento de dados. 2.2.1 Sistemas de
+arquivos distribuídos. 2.2.2 Armazenamento orientado a objeto (object store). 2.2.3 Sistemas de indexação.
+
+
+EMPREGO 10: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - ESPECIALIDADE:
+DESENVOLVIMENTO DE SISTEMAS
+DESENVOLVIMENTO DE SISTEMAS: 1 Desenvolvimento de sistemas. 1.1 Desenvolvimento web.
+1.1.1 JavaScript, HTML5, CSS3, WebSocket, single page application (SPA). 1.2 Framework JavaScript
+AngularJS, DHTML, AJAX, Vue JS. 1.3 Noções de desenvolvimento para dispositivos móveis. 1.4 Framework
+Apache CXF. 1.5 Usabilidade e acessibilidade na Internet, padrões W3C. 2 Análise estática de código-fonte
+(clean code e ferramenta SonarQube). 3 Arquitetura de software. 3.1 Interoperabilidade de sistemas. 3.2
+Arquitetura orientada a serviços. 3.2.1 Web services. 3.3 Arquitetura orientada a objetos. 3.4 Arquitetura. 3.5
+Camadas, modelo MVC. 3.6 Arquitetura de aplicações para ambiente web. 3.6.1 Servidor de aplicações;
+servidor web. 4 Ambientes Internet, extranet, intranet e portal: finalidades, características físicas e lógicas,
+aplicações e serviços. 5 Padrões XML, XSLT, UDDI, WSDL, SOAP, REST e JSON. 6 Engenharia de software.
+6.1 Levantamento de requisitos funcionais e não funcionais. 6.2 Análise de sistemas. 6.3 Qualidade de
+software. 6.4 Unified modeling language (UML). 6.5 Metodologias ágeis para o desenvolvimento de
+software: Scrum, XP, Lean. 7 Métrica de análise de ponto de função. 8 Noções de técnicas e ferramentas de
+codeless e nocode. 9 Noções de arquitetura SOA (service oriented architecture). 10 Noções de arquitetura
+cliente-servidor. 11 Ferramentas e framework de desenvolvimento Microsoft .Net. 12 Testes: conceitos
+básicos e aplicações; testes ágeis; teste de usabilidade de software; testes automatizados; tipos de testes;
+test-driven development (TDD); gestão do ciclo de vida de testes. 13 Desenvolvimento de sistemas web:
+conceitos básicos e aplicações; HTML5; CSS3; Single Page Application AJAX. 14 DevOps. 15 Noções de
+gestão da configuração de software. 16 Ferramenta de gestão da configuração GIT. 17 Noções de gestão
+de processos e modelagem de processos de negócio usando BPMN. 18 Noções de alta disponibilidade de
+sistemas. 19 Microsoft Power Platform. 19.1 Power Apps. 19.2 Power BI. 19.3 Power Automate. 19.4 Power
+Virtual Agents.
+BANCOS DE DADOS: 1 Conceitos e fundamentos. 2 Projeto e modelagem de banco de dados
+relacional. 3 Modelo e diagrama entidade relacionamento. 4 Notação Crow'sfoot. 5 Normalização. 6 SGBD
+Oracle, PostgreSQL, SQL Server e MySQL. 7 Linguagem SQL e PL/SQL. 8 Business intelligence. 9 Data
+warehouse, data mart, ODS, data mining, data lake, ETL e OLAP. 10 Modelagem dimensional de dados.
+SEGURANÇA DA INFORMAÇÃO: 1 Segurança da informação. 1.1 Conceitos de segurança da
+informação. 1.2 Tipos de ataques. 1.3 Mecanismos de segurança. 1.4 Classificação de informações. 1.5
+Princípios de segurança da informação. 1.5.1 Confidencialidade. 1.5.2 Integridade. 1.5.3 Disponibilidade. 1.5.4
+Não repúdio. 1.5.5 Privacidade. 1.6 Controle de acesso. 1.7 Segurança física e lógica.
+PROTEÇÃO DE DADOS E PRIVACIDADE: 1 Lei nº 13.709/2018 (Lei geral de proteção de dados
+pessoais (LGPD)). 2 Tratamento de Dados Pessoais no Poder Público, conforme orientação da ANPD
+(disponível em https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/documentos-de-
+publicacoes/guia-poderpublico-anpd-versao-final.pdf). 3 Princípios do Privacy by Design.
+
+EMPREGO 11: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - ESPECIALIDADE:
+INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO
+INFORMÁTICA: 1 Computadores. 1.1 Organização e arquitetura. 1.2 Componentes. 1.2.1 Hardware
+e software. 1.3 Sistemas de numeração e representação de dados. 1.4 Aritmética computacional. 2
+Sistemas operacionais. 2.1 Noções de sistemas operacionais: gerência de processador, gerência de
+memória, gerência de entrada e saída, dispositivos e impressoras e sistemas de arquivos. 2.2 Funções
+básicas e componentes. 2.3 Sistemas operacionais da família Microsoft Windows (Windows 11 e suas
+atualizações de função - feature updates). 3 Banco de dados. 3.1 Organização de arquivos e métodos de
+acesso. 3.2 Abstração e modelos de dados. 3.3 Sistemas gerenciadores de banco de dados. 3.4
+Linguagens de definição e manipulação de dados. 3.5 SQL. 3.6 Controle de proteção, segurança e
+integridade. 3.7 Banco de dados distribuídos e orientado a objetos. 4 Ambientes Linux e Windows. 5
+Noções de sistemas operacionais de rede: configuração, serviços, infraestrutura. 6 Noções de operação e
+administração do serviço de diretório Microsoft Active Directory e LDAP. 7 Arquitetura cliente-servidor. 8
+Noções de Internet e intranet. 9 Ferramentas e aplicações da informática. 10 Noções de instalação e
+configuração de dispositivos móveis nas plataformas iOS e Android. 11 Noções de instalação e
+configuração de drivers de dispositivos em sistemas operacionais de servidores Windows Server (2012 e
+2016) e GNU/Linux. 12 Manutenção de equipamentos de informática. 12.1 Computadores. 12.2 Monitores.
+12.3 Impressoras.
+SISTEMAS OPERACIONAIS: 1 Conceitos e configurações básicas de MS Windows Server 2012 e
+superiores (DNS, DHCP, Exchange, serviços de diretório Active Directory, GPO, failover clustering,
+protocolos Kerberos e NTLM, File Server, replicação e desduplicação) e Linux (sistema de arquivos EXT4,
+BTRFS e XFS, noções de LVM, gerenciamento de processos). 2 Gerenciamento de memória, processos,
+entrada e saída. 2.1 Conceito de processo e threads. 2.2 Gerenciamento de memória. 2.2.1 Memória real e
+memória virtual, paginação, segmentação, segmentação com paginação e swap. 2.3 Tipos de
+processamento. 2.3.1 Batch, transacional. 3 Administração de usuários, grupos, permissões, controles de
+acesso. 4 Noções de serviços de diretórios: lightweight directory access protocol - LDAP. 5 Virtualização de
+servidores. 6 Ferramentas de alta disponibilidade. 7 Contêineres e orquestração. 8 Contingência e
+continuidade de serviços. 9 Computação em nuvem. 9.1 Tipos de nuvem: privada, híbrida e pública. 9.2
+Infraestrutura (IaaS), plataforma (PaaS), contêiner (CaaS), software (SaaS).
+SEGURANÇA DA INFORMAÇÃO: 1 Gestão de segurança da informação: NBR ISO/IEC 27.001 e
+NBR ISO/IEC 27.002. 2 Métodos de autenticação: autenticação de dois fatores (2FA); baseada em
+biometria; por token e certificados; protocolos de autenticação - OAuth 2.0, OpenID Connect e JWT (JSON
+Web Tokens). 3 Ameaças e vulnerabilidades em aplicações: injection (SQL, LDAP); cross-site scripting (XSS);
+quebra de autenticação e gerenciamento de sessão; referência insegura a objetos; cross-site request
+forgery; armazenamento inseguro de dados criptografados. 4 Segurança de aplicativos web: conceitos de
+segurança de aplicativos web; análise de vulnerabilidades em aplicações web; metodologia open web
+application security project (OWASP); técnicas de proteção de aplicações web. 5 Prevenção e combate a
+ataques a redes de computadores, como DDoS, DoS, DNS spoofing, eavesdropping, phishing, brute force,
+port scanning. 6 Criptografia e proteção de dados em trânsito e em repouso. 7 Sistemas criptográficos
+simétricos e assimétricos e principais protocolos. 8 Assinatura e certificação digital. 9 Gestão de riscos e
+continuidade de negócio: Norma NBR ISO/IEC 27.005. 10 Lei nº 13.709/2018 e suas alterações (Lei Geral
+de Proteção de Dados Pessoais).
+COMPUTAÇÃO EM NUVEM: 1 Computação em nuvem. 1.1 Fundamentos de computação em
+nuvem. 1.2 Características de computação em nuvem. 1.3 Modelos de Serviços. 1.4 Modelos de
+implantação. 1.5 NIST SP 800-145.
+
+
+
+CESPE / CEBRASPE - 2026 - Telebras - Especialista em Gestão de Telecomunicações - Analista de Tecnologia da Informação
+Aplicada em 07/02/2026
+
+CARGO 2: ESPECIALISTA EM GESTÃO DE TELECOMUNICAÇÕES – ANALISTA DE TECNOLOGIA DA
+INFORMAÇÃO
+ANÁLISE DE SISTEMAS: 1 Processos de desenvolvimento de software. 1.1 CMMI-DEV v2.0. 1.2 RUP. 1.3
+Scrum 2020 e metodologias ágeis. 2 Orientação a objetos. 2.1 Conceitos fundamentais, análise,
+modelagem e padrões de projeto (design patterns). 3 Padrões de arquitetura. 3.1 MVC (model view
+controller). 3.2 Arquiteturas cliente/servidor, Internet e dispositivos móveis. 3.3 Arquiteturas baseadas
+em SOA (service oriented architecture), API, webservices, microsserviços e mobile. 3.4 Arquiteturas de
+contêineres (Docker) e orquestradores (Kubernetes, Docker Compose). 3.5 Noções de alta disponibilidade
+de sistemas. 4 Engenharia de software. 4.1 Conceitos de engenharia de software. 4.2 Levantamento e
+análise de requisitos funcionais e não funcionais. 4.3 Engenharia de requisitos. 4.4 Análise de negócios.
+4.5 Modelagem e documentação de sistemas (UML 2 ou superior). 4.6 Qualidade de software. 4.7
+Metodologias ágeis: Scrum 2020, XP, Lean. 4.8 Noções de técnicas e ferramentas de codeless e no-code
+(incluindo power automate). 5 Linguagens de programação. 5.1 Java (versão 6 ou superior). 5.2 Python
+(versão 3.10.0 ou superior). 5.3 C# (versão 8 ou superior).
+DESENVOLVIMENTO DE SISTEMAS: 1 Desenvolvimento de sistemas. 1.1 Desenvolvimento em linguagens
+de programação Java (versão 6 ou superior), Javascript. 1.2 Desenvolvimento para dispositivos móveis
+(Android e iOs). 2 Análise estática de código-fonte: clean code e ferramenta SonarQube. 3 Arquitetura de
+software. 3.1 Interoperabilidade de sistemas. 3.2 Arquitetura e linguagem orientada a serviços. 3.3 Web
+services. 3.4 API. 3.5 Arquitetura e linguagem orientada a objetos. 3.6 Arquitetura de aplicações para
+ambiente web. 3.7 Servidor de aplicações. 3.8 Servidor web. 4 Ambientes Internet, extranet, intranet e
+portal: finalidades, características físicas e lógicas, aplicações e serviços. 5 Padrões XML, XSLT, UDDI, REST
+e JSON. 6 DevOps. 7 Ferramenta de gestão da configuração GIT. 7.1 Testes. 7.1.1 Noções de testes de
+aplicações. 7.1.2 Testes ágeis. 7.1.3 Teste de usabilidade de software. 7.1.4 Testes automatizados. 7.1.5
+Tipos de testes. 7.1.6 Test-driven development (TDD). 7.1.7 Gestão do ciclo de vida de testes. 7.2 RPA
+(robotic process automation). 8 Metodologias ágeis de desenvolvimento. 8.1 Scrum. 8.2 Kanban. 8.3 XP.
+9 Padrões de desenvolvimento e reúso. 10 Codificação de software (transacionais, analíticos, mobile e
+API). 11 Metodologia de ponto de função. 12 Engenharia de requisitos. 12.1 Classificação de requisitos.
+12.2 Processo de engenharia de requisitos. 12.3 Técnicas de elicitação de requisitos. 13 Tecnologias e
+práticas de frontend web. 13.1 HTML, CSS, UX, Ajax, frameworks (VueJS e React). 13.2 Padrões de
+frontend: SPA e PWA. 14 Protocolos HTTPS, SSL/TLS. 15 Blockchain. 16 Design de software. 16.1
+Arquitetura hexagonal, microsserviços (orquestração de serviços e API gateway) e contêineres. 17
+Transações distribuídas. 18 User experience (UX). 18.1 Sistemas de gestão de conteúdo. 18.1.1 Conceitos
+básicos e aplicações. 18.1.2 Arquitetura de informação. 18.1.3 Portais corporativos: conceitos básicos e
+aplicações. 18.1.4 Workflow. 18.1.5 Noções de acessibilidade e usabilidade. 18.1.6 Recomendações W3C
+para desenvolvimento web (web standards). 18.1.7 Desenho e planejamento de interação em aplicações
+web. 19 Noções de inteligência artificial (IA), análise de dados e big data.
+BANCOS DE DADOS: 1 Fundamentos de bancos de dados. 1.1 Conceitos básicos. 1.2 Arquitetura e
+estrutura de dados. 1.3 Propriedades de banco de dados. 1.4 Abordagem relacional. 1.5 Integridade
+referencial. 1.6 SGBD: conceitos, funções e tipos. 2 Modelagem de dados. 2.1 Modelagem conceitual,
+lógica e física. 2.2 Normalização de dados. 2.3 Modelagem dimensional. 2.4 Avaliação de modelos de
+dados. 3 Linguagens de banco de dados. 3.1 Linguagem SQL (ANSI). 3.2 Linguagem de definição de dados
+(DDL). 3.3 Linguagem de manipulação de dados (DML). 4 Administração e tecnologias de banco de dados.
+4.1 Noções de administração de dados e de bancos de dados. 4.2 Arquitetura e políticas de
+armazenamento de dados. 4.3 Noções de otimização de performance em larga escala. 4.4 Backup e
+restauração de dados. 5 Plataformas de SGBD. 5.1 Oracle 21C. 5.2 MySQL. 5.3 PostgreSQL. 6 Tecnologias
+e tendências em bancos de dados. 6.1 Banco de dados NoSQL. 6.2 Banco de dados em memória. 6.3 Data
+lakes e soluções para big data. 6.4 Técnicas de integração e ingestão de dados: ETL/ELT, transferência de
+arquivos, integração via base de dados. 7 Metadados.
+INTELIGÊNCIA DE NEGÓCIOS (BUSINESS INTELLIGENCE): 1 Conceitos, fundamentos, características,
+técnicas e métodos de business intelligence (BI). 2 Sistemas de suporte à decisão e gestão de conteúdo. 3
+Arquitetura e aplicações de data warehouse com ETL e OLAP. 4 Definições e conceitos de data warehouse
+e data mining. 5 Visualização de dados: BD individuais e cubos. 6 Técnicas de modelagem e otimização de
+bases de dados multidimensionais. 7 Mapeamento das fontes de dados: técnicas para coleta de dados. 8
+Ecossistema de big data Apache Hadoop; arquitetura e análise de requisitos para sistemas analíticos. 9
+Álgebra relacional e SQL (padrão ANSI). 10 Banco de dados NoSQL. 11 Visualização e análise exploratória
+de dados. 11.1 Ferramentas de criação de dashboards (Qlik, MicroStrategy Dossiê, Tableau e Pentaho).
+11.2 Storytelling. 11.3 Elaboração de painéis e dashboard. 11.4 Elaboração de relatórios analíticos.
+SEGURANÇA DA INFORMAÇÃO: 1 Fundamentos. 1.1 Confidencialidade, integridade, disponibilidade,
+autenticidade e não repúdio. 2 Políticas de segurança da informação. Gestão de segurança da informação:
+NBR ISO/IEC 27001 e NBR ISO/IEC 27002. 2 Métodos de autenticação. 2.1 Autenticação de dois fatores
+(2FA), baseada em biometria, por token e certificados. 2.2 Protocolos de autenticação: OAuth 2.0, OpenID
+Connect e JWT (JSON Web Tokens). 3 Ameaças e vulnerabilidades em aplicações: injection (SQL, LDAP),
+cross-site scripting (XSS), quebra de autenticação e gerenciamento de sessão, referência insegura a
+objetos, cross-site request forgery, armazenamento inseguro de dados criptografados. 4 Segurança de
+aplicativos web: conceitos de segurança de aplicativos web, análise de vulnerabilidades em aplicações
+web, metodologia open web application security project (OWASP), técnicas de proteção de aplicações
+web. 5 Prevenção e combate a ataques a redes de computadores, como DDoS, DoS, DNS spoofing,
+eavesdropping, phishing, brute force, port scanning. 6 Criptografia e proteção de dados em trânsito e em
+repouso; sistemas criptográficos simétricos e assimétricos e principais protocolos. 7 Assinatura e
+certificação digital. 8 Gestão de riscos e continuidade de negócio: norma NBR ISO/IEC 27005. 9 Lei nº
+13.709/2018 e suas alterações (Lei Geral de Proteção de Dados Pessoais). 10 Vulnerabilidades e ataques
+a sistemas computacionais. 11 Segurança física e lógica dos ativos de TI. 12 Conceitos: 12.1 IDS (Intrusion
+Detection System). 12.2 IPS (Intrusion Prevention System). 12.3 SIEM (Security Information and Event
+Management) 13 NIST Cybersecurity Framework.
+GOVERNANÇA DE TI: 1 Governança corporativa de TI (COBIT 2019, ISO/IEC 38500). 2 Gestão de riscos de
+TI (ISO 31000, COSO). 3 Gestão de serviços de TI (ITIL v4). 4 Gestão de projetos e metodologias ágeis
+(PMBOK, SCRUM, Kanban). 5 Planejamento estratégico de TI (PETI, PDTI). 6 Gestão de processos (BPMN,
+melhoria contínua). 7 Compliance e conformidade normativa. 8 Indicadores de desempenho (KPIs, BSC).
+9 Cibersegurança e continuidade de negócios (ISO 27001/22301, 27002, NIST).
+FISCALIZAÇÃO DE CONTRATOS DE TI: 1 Gestão de contratação de soluções de TI. 2 Legislação aplicável à
+contratação de bens e serviços de TI (incluindo suas alterações). 2.1 Lei nº 13.303/2016. 3 Elaboração e
+fiscalização de contratos de tecnologia da informação. 3.1 Critérios de remuneração por esforço versus
+produto. 3.2 Cláusulas e indicadores de nível de serviço. 3.3 Papel do fiscalizador do contrato. 3.4 Papel
+do preposto da contratada. 3.5 Acompanhamento da execução contratual. 3.6 Registro e notificação de
+irregularidades. 3.7 Definição e aplicação de penalidades e sanções administrativas. 3.8 Contratações de
+serviços de TI baseadas em unidade de serviço técnico (UST), em pontos de função (PF) e em postos de
+trabalho com níveis de serviço.
+
+CESPE / CEBRASPE - 2026 - TCU - Auditor Federal de Controle Externo - Área de Controle Externo
+Aplicada em 22/02/2026
+
+
+18.2.1.2 CONHECIMENTOS ESPECÍFICOS
+INFRAESTRUTURA DE TI: 1 Arquitetura Infraestrutura de TI. Topologias físicas e lógicas de redes corporativas.
+Arquiteturas de data center (on-premises, cloud, híbrida). Infraestrutura hiperconvergente. Arquitetura
+escalável, tolerante a falhas e redundante. 2 Redes e Comunicação de Dados. Protocolos de comunicação de
+dados TCP, UDP, SCTP, ARP, TLS, SSL, OSPF, BGP, DNS, DHCP, ICMP, FTP, SFTP, SSH, HTTP, HTTPS, SMTP, IMAP,
+POP3. VLANs, STP, QoS, roteamento e switching em ambientes corporativos. SDN (Software Defined
+Networking) e redes programáveis. Wireless corporativo: Wi-Fi 6, WPA3, roaming, mesh. 3 Sistemas
+Operacionais e Servidores. Administração avançada de Linux e Windows Server. Virtualização (KVM, VMware
+vSphere/ESXi. Serviços de diretório (Active Directory, LDAP). Gerenciamento de usuários, permissões, GPOs.
+4 Armazenamento e Backup. SAN, NAS, DAS: arquiteturas e protocolos (iSCSI, NFS, SMB). RAID (níveis,
+vantagens, hot-spare). Backup e recuperação: RPO, RTO, snapshots, deduplicação. Oracle RMAN. 5 Segurança
+de Infraestrutura. Hardening de servidores e dispositivos de rede. Firewalls (NGFW), IDS/IPS, proxies, NAC.
+VPNs, SSL/TLS, PKI, criptografia de dados. Segmentação de rede e zonas de segurança. 6 Monitoramento,
+Gestão e Automação. Ferramentas: Zabbix, New Relic e Grafana. Gerência de capacidade, disponibilidade e
+desempenho. ITIL v4: incidentes, problemas, mudanças e configurações (CMDB). Scripts e automação com
+PowerShell, Bash e Puppet. 7 Alta Disponibilidade e Recuperação de Desastres. Clusters de alta
+disponibilidade e balanceamento de carga. Failover, heartbeat, fencing. Planos de continuidade de negócios
+e testes de DR.
+ENGENHARIA DE DADOS: 1 Bancos de Dados. Relacionais: Oracle e Microsoft SQL Server. Não relacionais
+(NoSQL): Elasticsearch e MongoDB. Modelagens de dados. Relacional, multidimensional, nosql. SQL
+(Procedural Language / Structured Query Language). 2 Arquitetura de Inteligência de Negócio.
+DataWarehouse, DataMart, DataLake, DataMesh. 3 Conectores e integração com fontes de dados. APIs
+REST/SOAP, Web Services. Arquivos planos (CSV, JSON, XML, Parquet). Mensageria e eventos. Controle de
+Integridade de dados. Segurança na captação de dados (TLS, autenticação, mascaramento). Estratégias de
+buffer e ordenação. 4 Fluxo de manipulação de dados. ETL. Pepiline de dados: versionamento, logging e
+auditoria, tolerância a falhas, retries e checkpoints, Integração com CI/CD. 5 Governança e Qualidade de
+Dados. Linhagem e catalogação. Qualidade de dados: validação, conformidade, deduplicação. Metadados,
+glossários de dados, políticas de acesso. 6 Integração com nuvem. Serviços gerenciados (Azure Data Factory,
+Azure Service Fabric, Azure Databricks). Armazenamento (S3, Azure Blob, GCS). Integração com serviços de
+IA e análise.
+ENGENHARIA DE SOFTWARE: 1 Arquitetura de Software. Padrões arquiteturais. Monolito. Microserviços,
+Serverless. Arquitetura orientada à eventos e mensageria. Padrões de integração (API Gateway, Service Mesh,
+CQRS). 2 Design e Programação. Padrões de projeto (GoF e Grasp). Concorrência, paralelismo, multithreading
+e programação assíncrona. 3 APIs e Integrações. Design e versionamento de APIs RESTful. Boas práticas de
+autenticação/autorização (OAuth2, JWT, OpenID Connect). 4 Persistência de Dados. Modelagem relacional e
+normalização. Bancos NoSQL (MongoDB e ElasticSearch). Versionamento e migração de esquemas. 5 DevOps
+e Integração Contínua. Pipelines de CI/CD (GitHub Actions). Build, testes e deploy automatizados. Docker e
+orquestração com Kubernetes. Monitoramento e observabilidade: Grafana e New Relic. 6 Testes e Qualidade
+de Código. Testes automatizados: unitários, integração, contrato (API). Análise estática de código e cobertura
+(SonarQube). 7 Linguagens de programação Java. 8. Desenvolvimento seguro. DevSecOps.
+SEGURANÇA DA INFORMAÇÃO: 1 Gestão de Identidades e Acesso. Autenticação e Autorização, Single Sign-
+On (SSO), Security Assertion Markup Language (SAML), OAuth2 e OpenId Connect. 2 Privacidade e segurança
+por padrão. 3 Malware. virus, keylogger, trojan, spyware, backdoor, worms, rootkit, adware, fileless,
+ransomware. 4 Controles e testes de segurança para aplicações Web e Web Services. 5 Múltiplos Fatores de
+Autenticação (MFA). 6 Soluções para Segurança da Informação. Firewall, Intrusion Detection System (IDS),
+Intrusion Prevention System (IPS), Security Information and Event Management (SIEM), Proxy, Identity Access
+Management (IAM), Privileged Access Management (PAM), Antivírus, Antispam. 7 Frameworks de segurança
+da informação e segurança cibernética. MITRE ATT&CK, CIS Controls e NIST CyberSecurity Framework (NIST
+CSF). 8 Tratamento de Incidentes Cibernéticos. 9 Assinatura e certificação digital, criptografia e proteção de
+dados em trânsito e em repouso. 10 Segurança em nuvens e de contêineres. 11 Ataques a redes de
+computadores. DoS, DDoS, botnets, phishing, zero-day exploits, ping da morte, UDP Flood, MAC flooding, IP
+spoofing, ARP spoofing, buffer overflow, SQL injection, Cross-Site Scripting (XSS), DNS Poisoning.
+COMPUTAÇÃO EM NUVEM: 1 Fundamentos de Computação em Nuvem. Modelos de serviço: IaaS, PaaS,
+SaaS. Modelos de implantação: nuvem pública, privada, híbrida. Arquitetura orientada a serviços (SOA) e
+microsserviços. Elasticidade, escalabilidade e alta disponibilidade 2 Plataformas e Serviços de Nuvem: AWS,
+Microsoft Azure e Google Cloud Platform. 3 Arquitetura de Soluções em Nuvem. Design de sistemas
+distribuídos resilientes. Arquiteturas serverless e event-driven. Balanceamento de carga e auto
+escalonamento. Containers e orquestração (Docker, Kubernetes). 4 Redes e Segurança em Nuvem. VPNs, sub-
+redes, gateways e grupos de segurança. Gestão de identidade e acesso (IAM, RBAC, MFA). Criptografia em
+trânsito e em repouso (TLS, KMS). Zero Trust Architecture em ambientes de nuvem. VPNs site-to-site, Direct
+Connect, ExpressRoute 5 DevOps, CI/CD e Infraestrutura como Código (IaC). Ferrramentas: Terraform.
+Pipelines de integração e entrega contínua (Jenkins, GitHub Actions). Observabilidade: monitoramento,
+logging, tracing (CloudWatch, Azure Monitor, GCloud Monitoring). 6 Governança, Compliance e Custos.
+Gerenciamento de custos e otimização de recursos. Políticas de uso e governança em nuvem (tagueamento,
+cotas, limites). Conformidade com normas e padrões (ISO/IEC 27001, NIST 800-53, LGPD). FinOps. 7
+Armazenamento e Processamento de Dados. Tipos de armazenamento: objetos, blocos, arquivos. Data Lakes
+e processamento distribuído. Integração com Big Data e AI. 8 Migração e Modernização de Aplicações.
+Estratégias de migração. Ferramentas de migração (AWS Migration Hub, Azure Migrate, GCloud Migration
+Center). 9 Multicloud. Arquiteturas multicloud e híbridas; Nuvem soberana e soberania de dados. 10 Normas
+sobre computação em nuvem no governo federal.
+INTELIGÊNCIA ARTIFICIAL: 1 Aprendizado de Máquina: supervisionado, não supervisionado, semi-
+supervisionado, aprendizado por reforço, análise preditiva. 2 Redes Neurais e Deep Learning. Arquiteturas de
+redes neurais, Frameworks, técnicas de treinamento e aplicações. 3 Processamento de linguagem natural.
+Modelos, pré-processamento, agentes inteligentes e sistemas multiagentes. 4 Inteligência Artificial
+Generativa. 5 Arquitetura e engenharia de sistemas de IA. MLOps. Deploy de modelos. Integração com
+computação em nuvem. 6 Ética, Transparência e Responsabilidade em IA. Explicabilidade e interpretabilidade
+de modelos. Viés algorítmico e discriminação. LGPD e impactos regulatórios da IA. Princípios éticos para uso
+de IA.
+CONTRATAÇÕES DE TI: 1 Etapas da Contratação de Soluções de TI. Estudo técnico preliminar (ETP). Termo de
+Referência (TR) e Projeto Básico. Análise de riscos. Pesquisa de preços e matriz de alocação de
+responsabilidades (RACI). 2 Tipos de Soluções e Modelos de Serviço. Contratação de software sob demanda,
+licenciamento, SaaS, IaaS, PaaS. Fábrica de software e sustentação de sistemas. Serviços de infraestrutura em
+nuvem e data center. Serviços gerenciados de TI e outsourcing. 3 Governança, Fiscalização e Gestão de
+Contratos. Papéis e responsabilidades: gestor, fiscal técnico, fiscal administrativo. Indicadores de nível de
+serviço (SLAs) e penalidades. Gestão de mudanças contratuais e reequilíbrio econômico-financeiro. 4 Riscos
+e Controles em Contratações. Identificação, análise e resposta a riscos em contratos de TI. Controles internos
+aplicáveis às contratações públicas. Auditoria e responsabilização (jurídica e administrativa). 5 Aspectos
+Técnicos e Estratégicos. Integração com o PDTIC e alinhamento com a estratégia institucional. Mapeamento
+e definição de requisitos técnicos e não funcionais. Sustentabilidade, acessibilidade e segurança da
+informação nos contratos. 6 Legislação e Normativos Aplicáveis. Lei nº 14.133/2021, Decreto nº 10.540/2020,
+Lei nº 13.709/2018 – LGPD (impactos em contratos de TI). Instruções Normativas da Administração Pública.
+IN SGD/ME nº 01/2019 – Planejamento das contratações de soluções de TI. IN SGD/ME nº 94/2022 –
+Governança, Gestão e Fiscalização de Contratos de TI. IN SGD/ME nº 65/2021 – Gestão de riscos em
+contratações de TI.
+GESTÃO DE TECNOLOGIA DA INFORMAÇÃO: 1 Gerenciamento de serviços (ITIL v4): conceitos básicos,
+estrutura e objetivos. 2 Governança de TI (COBIT 5): conceitos básicos, estrutura e objetivos. 3 Metodologias
+ágeis: Scrum, XP, Kanban, TDD, BDD e DDD

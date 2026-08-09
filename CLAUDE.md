@@ -97,6 +97,17 @@ bigramas); refazer a interação com bloco; e testar o hedge nas 50 questões fo
 Qconcursos — um "bloco de 2" costuma ser pedaço de um de 4. Mais dados não consertam isso;
 só provas originais consertariam.
 
+## Duas fontes, não uma
+
+`dataset/questoes.jsonl` é o que a banca **perguntou**. `topicos/editais_passados_cebraspe.txt`
+é o que ela **anunciou** — compilado de editais de TI recentes da CEBRASPE (2026: VALEC,
+TCE-RN, FUNPRESP-JUD, Telebras, TCU e outros), mantido e alimentado pelo usuário ao longo
+do tempo.
+
+Cruzar as duas é o que transforma "ponto cego" de palpite em medida: **tópico que aparece
+em vários editais e tem zero questão no dataset é candidato forte a cair.** O arquivo cresce
+— releia antes de usar, não confie na lista de órgãos acima.
+
 ## Ponto cego atual
 
 O dataset cobre **70 das 120 questões** da prova. Os `discipline_ids` da URL filtram só TI.
